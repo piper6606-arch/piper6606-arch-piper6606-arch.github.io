@@ -1,0 +1,665 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://ivymanorjewelry.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://ivymanorjewelry.com/collections/hoops.atom"/>
+  <title>Ivy Manor Jewelry</title>
+  <updated>2026-08-19T21:51:03-07:00</updated>
+  <author>
+    <name>Ivy Manor Jewelry</name>
+  </author>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12261946491183</id>
+    <published>2026-08-19T21:51:03-07:00</published>
+    <updated>2026-08-19T21:51:03-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/veda-triple-silver-hoops"/>
+    <title>Veda Triple Silver Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/64.png?v=1770292067"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            68.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Veda Triple Silver Hoops <span>are a bold power piece that reimagines the classic chunky hoop. Three voluminous, tubular bands fan out into a single architectural shape, radiating serious “main character energy” as the perfect finish for a sharp blazer or sleek evening bun.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12261946491183</id>
+      <title>Default Title</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12261927452975</id>
+    <published>2026-08-19T21:51:02-07:00</published>
+    <updated>2026-08-19T21:51:02-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/veda-triple-gold-hoops"/>
+    <title>Veda Triple Gold Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/61_7918e47a-91b3-4014-b2bc-91b28a8828aa.png?v=1770291454"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            68.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Veda Triple Gold Hoops are a bold power piece that reimagines the classic chunky hoop. Three voluminous, tubular bands fan out into a single architectural shape, radiating serious “main character energy” as the perfect finish for a sharp blazer or sleek evening bun.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12261927452975</id>
+      <title>Default Title</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11892635894063</id>
+    <published>2026-08-19T21:50:38-07:00</published>
+    <updated>2026-08-19T21:50:38-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/solar-flare-silver-hoops"/>
+    <title>Solar Flare Silver Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/143_2cedf4c9-8cb6-49a1-b1e4-c62d3053ab4e.png?v=1769671414"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            62.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Solar Flare Hoops radiate main character energy, reimagining the classic chunky hoop with deep, sunburst-inspired ridges that catch and throw light. This sculptural, bold design offers a modern take on the statement hoop with an intentionally irregular, "found object" luxury feel—instantly elevating any look with its substantial presence.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11892635894063</id>
+      <title>Default Title</title>
+      <s:price currency="USD">62.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11890585174319</id>
+    <published>2026-08-19T21:50:35-07:00</published>
+    <updated>2026-08-19T21:50:35-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/solar-flare-hoops"/>
+    <title>Solar Flare Gold Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/141_22fdfb13-a0dc-4958-9a66-ffefcb5fe91f.png?v=1769671494"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            62.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Solar Flare Gold Hoops radiate main character energy, reimagining the classic chunky hoop with deep, sunburst-inspired ridges that catch and throw light. This sculptural, bold design offers a modern take on the statement hoop with an intentionally irregular, "found object" luxury feel—instantly elevating any look with its substantial presence.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11890585174319</id>
+      <title>Gold</title>
+      <s:price currency="USD">62.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10265908969775</id>
+    <published>2026-08-19T21:49:43-07:00</published>
+    <updated>2026-08-19T21:49:43-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/aly-silver-oval-hoops"/>
+    <title>Aly Silver Oval Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/1_de0db937-518f-4c72-8746-02e1e1bdade1.png?v=1766740605"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            50.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The sleek and sexy Aly Silver Oval Hoops are your new go-to. This unisex styling piece is a badass, sculptural take on a classic round hoop. The clicker closure makes for super comfy wear. Perfect for work or play.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10265908969775</id>
+      <title>Default Title</title>
+      <s:price currency="USD">50.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10265824985391</id>
+    <published>2026-08-19T21:49:39-07:00</published>
+    <updated>2026-08-19T21:49:39-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/courtney-silver-heart-hoops"/>
+    <title>Courtney Silver Heart Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Courtney_Hoops_Silver_2.jpg?v=1769742300"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            55.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The puffy Courtney Silver Heart Hoops are a cute, fresh take on the chunky hoop. Pair with jeans and a hoodie to elevate an everyday outfit, or with a statement necklace for a sculptural, bold look.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10265824985391</id>
+      <title>Default Title</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10105578619183</id>
+    <published>2026-08-19T21:49:02-07:00</published>
+    <updated>2026-08-19T21:49:02-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/dewdrop-chunky-gold-hoops-medium"/>
+    <title>Dewdrop Chunky Gold Hoops Medium</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Dewdrop_Hoops_Medium_03a6859d-5f09-41b8-869d-39247c0c4c76.jpg?v=1721594382"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Dewdrop Chunky Gold Hoops make a serious style statement, but they're ultra-light enough for everyday wear. Pair them with minimal studs or tiny hoops for the ultimate ear stack. Shown in Medium.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10105578619183</id>
+      <title>Default Title</title>
+      <s:price currency="USD">60.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10105578455343</id>
+    <published>2026-08-19T21:49:01-07:00</published>
+    <updated>2026-08-19T21:49:01-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/dewdrop-chunky-gold-hoops-small"/>
+    <title>Dewdrop Chunky Gold Hoops Small</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Dewdrop_Hoops_Small_093f69e6-3fd9-4c63-929f-410c8f4f8f04.jpg?v=1721594381"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            55.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Dewdrop Chunky Gold Hoops make a serious style statement, but they're ultra-light enough for everyday wear. Pair them with minimal studs or tiny hoops for the ultimate ear stack. Shown in Small.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10105578455343</id>
+      <title>Default Title</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10105576096047</id>
+    <published>2026-08-19T21:48:58-07:00</published>
+    <updated>2026-08-19T21:48:58-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/aly-gold-oval-hoops"/>
+    <title>Aly Gold Oval Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/1_b3997a87-70d6-4cbb-92d9-da8523717097.png?v=1766740664"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            55.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The sleek and sexy Aly Gold Oval Hoops are your new go-to. This unisex styling piece is a badass, sculptural take on a classic round hoop. The clicker closure makes for super comfy wear. Perfect for work or play.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10105576096047</id>
+      <title>Default Title</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10105574261039</id>
+    <published>2026-08-19T21:48:57-07:00</published>
+    <updated>2026-08-19T21:48:57-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/gold-chunky-medium-hoops"/>
+    <title>Gold Chunky Medium Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Gold_Chunky_Hoops_2.jpg?v=1721594383"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>These chunky, lightweight hoops have a pillowy look that elevate any ear stack. The perfect accessory that's not too much and not too little. Stack with simple stud earrings for a look that's both bold and sweet. </p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10105574261039</id>
+      <title>Default Title</title>
+      <s:price currency="USD">60.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10105568493871</id>
+    <published>2026-08-19T21:48:56-07:00</published>
+    <updated>2026-08-19T21:48:56-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/lex-pearl-studded-hoops"/>
+    <title>Lex Pearl Studded Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Lex_Earrings.jpg?v=1721594380"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            65.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>A true modern classic, the Lex Pearl Studded Hoops feature a sculptural shape inlaid with tiny pearls and crystals. Wear yours to a gallery opening or a chill night at a local brew pub - they're that versatile. </p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10105568493871</id>
+      <title>Default Title</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10105552503087</id>
+    <published>2026-08-19T21:48:53-07:00</published>
+    <updated>2026-08-19T21:48:53-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/classic-medium-gold-hoops"/>
+    <title>Classic Medium Gold Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Classic_Medium_Gold_Hoops.jpg?v=1721594373"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            40.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The essential everyday piece! Our Classic Gold Hoops are perfect worn alone or as a solid foundation for your layering stack. The click-on closure ensures maximum comfort for everyday wear. Shown in Medium.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10105552503087</id>
+      <title>Default Title</title>
+      <s:price currency="USD">40.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10105552306479</id>
+    <published>2026-08-19T21:48:52-07:00</published>
+    <updated>2026-08-19T21:48:52-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/classic-small-gold-hoops"/>
+    <title>Classic Small Gold Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Classic_Small_Gold_Hoops.jpg?v=1721594371"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            35.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The essential everyday piece! Our Classic Gold Hoops are perfect worn alone or as a solid foundation for your layering stack. The click-on closure ensures maximum comfort for everyday wear. Shown in Small.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10105552306479</id>
+      <title>Default Title</title>
+      <s:price currency="USD">35.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10087085408559</id>
+    <published>2026-08-19T21:48:45-07:00</published>
+    <updated>2026-08-19T21:48:45-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/eras-chubby-hoop-earrings"/>
+    <title>Eras Chubby Hoop Earrings</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Eras_Hoops.jpg?v=1721594383"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            55.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The round and lightweight Eras Chubby Hoop Earrings have a soft curvy shape that feels like a pure, elevated classic. A perfect wear-everyday pair that elevates a neutral outfit and adds a touch of glam to a basic fit.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:tag>Steel</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10087085408559</id>
+      <title>Default Title</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10087034650927</id>
+    <published>2026-08-19T21:48:43-07:00</published>
+    <updated>2026-08-19T21:48:43-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/jules-colorful-studded-hoops"/>
+    <title>Jules Colorful Studded Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Jules_Hoops.jpg?v=1721594381"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            55.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Playful and luminous, the Jules Colorful Studded Hoops feature tiny rainbow crystals that adorn a sculptural gold hoop. They're bold enough to be the main character, but still layer beautifully.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:tag>Steel</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10087034650927</id>
+      <title>Default Title</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10087002210607</id>
+    <published>2026-08-19T21:48:42-07:00</published>
+    <updated>2026-08-19T21:48:42-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/courtney-gold-heart-hoops"/>
+    <title>Courtney Gold Heart Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Courtney_Hoops_Gold.jpg?v=1769742302"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The puffy Courtney Gold Heart Hoops are a cute, fresh take on the chunky hoop. Pair with jeans and a hoodie to elevate an everyday outfit, or with a statement necklace for a sculptural, bold look.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10087002210607</id>
+      <title>Default Title</title>
+      <s:price currency="USD">60.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

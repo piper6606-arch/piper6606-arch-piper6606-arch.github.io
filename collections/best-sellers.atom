@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://ivymanorjewelry.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://ivymanorjewelry.com/collections/best-sellers.atom"/>
+  <title>Ivy Manor Jewelry</title>
+  <updated>2026-08-19T21:50:59-07:00</updated>
+  <author>
+    <name>Ivy Manor Jewelry</name>
+  </author>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12261493604655</id>
+    <published>2026-08-19T21:50:59-07:00</published>
+    <updated>2026-08-19T21:50:59-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/kaia-baroque-drops"/>
+    <title>Kaia Baroque Drops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/41.png?v=1770290456"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Kaia Baroque Drops deliver that coveted "perfectly imperfect" aesthetic in one chic package. We contrasted a sleek, geometric gold link with a raw, square-cut baroque pearl, blending industrial cool with organic beauty. The creamy luster of the pearl softens the architectural hardware, making this the ultimate day-to-night hero piece that looks just as expensive with vintage denim as it does with silk.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Drop Earrings</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12261493604655</id>
+      <title>Default Title</title>
+      <s:price currency="USD">60.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10278169149743</id>
+    <published>2026-08-19T21:49:53-07:00</published>
+    <updated>2026-08-19T21:49:53-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/lana-silver-pear-drop-earrings"/>
+    <title>Lana Silver Pear Drop Earrings</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Lana_Earrings_Silver_1b802b02-a463-4825-a81a-d39a98971cab.jpg?v=1722364067"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            86.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>We've got a burning desire for this red-carpet worthy set. Featuring a dangling chain of pear-shaped crystals set in sterling silver, the Lana earrings are the icon, the legend, and the moment.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Drop Earrings</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10278169149743</id>
+      <title>Default Title</title>
+      <s:price currency="USD">86.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10265901990191</id>
+    <published>2026-08-19T21:49:40-07:00</published>
+    <updated>2026-08-19T21:49:40-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/millie-silver-waterfall-earrings"/>
+    <title>Ella Triangle Silver Tassel Earrings</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/2_a9bceb16-564e-45d3-97a7-a1a72128c7aa.png?v=1766732568"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            65.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="UTF-8">The Ella Triangle Silver Tassel Earrings are here to command attention. We reimagined the classic tassel earring with a modern geometric edge, pairing a sharp Silver triangle frame with a sparkling CZ and elegant beaded tassels that dance with every move.<br></p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Drop Earrings</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10265901990191</id>
+      <title>Default Title</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10105577505071</id>
+    <published>2026-08-19T21:48:59-07:00</published>
+    <updated>2026-08-19T21:48:59-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/cloud-pearl-huggies"/>
+    <title>Cloud Pearl Huggies</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Cloud_Pearl_Huggies.jpg?v=1721594372"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Basic, but never boring. The Cloud Pearl Huggies are a delicate, everyday go-to with a freshwater pearl dangling from a pair of classic huggie hoops. Perfect for date night or Sunday brunch.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Drop Earrings</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10105577505071</id>
+      <title>Default Title</title>
+      <s:price currency="USD">60.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10105545261359</id>
+    <published>2026-08-19T21:48:49-07:00</published>
+    <updated>2026-08-19T21:48:49-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/fez-cuban-link-chain-earrings"/>
+    <title>Fez Cuban Link Chain Earrings</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Fez_Earrings_1.jpg?v=1721594375"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            55.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Fez Cuban Link Chain Earrings are giving bold, Versace-era vibes. With 10 medium chain links secured by a push-back closure, this pair is tough but still delicate. Pair with a simple gold necklace for maximum impact.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Drop Earrings</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10105545261359</id>
+      <title>Default Title</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10092542361903</id>
+    <published>2026-08-19T21:48:48-07:00</published>
+    <updated>2026-08-19T21:48:48-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/celeste-star-dangle-huggies"/>
+    <title>Celeste Star Dangle Huggies</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/CelesteHuggies.jpg?v=1721535147"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            70.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span style="font-size: 0.875rem;">Dare we say...celestial? The Celeste Star Dangle Huggies feature the prettiest starburst-shaped charms dangling from crystal-studded huggie </span>hoops. Feels like wearing a tiny piece of the night sky. </p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Drop Earrings</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Vermeil</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10092542361903</id>
+      <title>Default Title</title>
+      <s:price currency="USD">70.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10087194951983</id>
+    <published>2026-08-19T21:48:46-07:00</published>
+    <updated>2026-08-19T21:48:46-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/millie-gold-waterfall-earrings"/>
+    <title>Ella Triangle Gold Tassel Earrings</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/1_65d2b5cb-b0f1-42b5-a318-c45d6d4d8f46.png?v=1766739863"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            72.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="UTF-8">The Ella Triangle Gold Tassel Earrings are here to command attention. We reimagined the classic tassel earring with a modern geometric edge, pairing a sharp gold triangle frame with a sparkling CZ and elegant beaded tassels that dance with every move.<br></p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Drop Earrings</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:tag>Vermeil</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10087194951983</id>
+      <title>Default Title</title>
+      <s:price currency="USD">72.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10068993933615</id>
+    <published>2026-08-19T21:48:41-07:00</published>
+    <updated>2026-08-19T21:48:41-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/lana-gold-pear-drop-earrings"/>
+    <title>Lana Gold Pear Drop Earrings</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Lana_Earrings_Gold_0c9ab406-8582-48a1-9c30-de600b02a56e.jpg?v=1722364068"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            86.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>We've got a burning desire for this red-carpet worthy set. Featuring a dangling chain of pear-shaped crystals set in 14k gold vermeil, the Lana earrings are the icon, the legend, and the moment.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Drop Earrings</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:tag>Vermeil</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10068993933615</id>
+      <title>Default Title</title>
+      <s:price currency="USD">86.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

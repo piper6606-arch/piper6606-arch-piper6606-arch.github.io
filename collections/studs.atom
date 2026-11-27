@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://ivymanorjewelry.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://ivymanorjewelry.com/collections/studs.atom"/>
+  <title>Ivy Manor Jewelry</title>
+  <updated>2026-08-19T21:50:41-07:00</updated>
+  <author>
+    <name>Ivy Manor Jewelry</name>
+  </author>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11892855144751</id>
+    <published>2026-08-19T21:50:41-07:00</published>
+    <updated>2026-08-19T21:50:41-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/siren-silver-spiral-studs"/>
+    <title>Siren Silver Spiral Studs</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/103_aeaacc16-4e59-4b12-bf28-e02367f70957.png?v=1769678737"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            49.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Siren Silver Spiral Studs are giving serious "out of office" energy, even if you’re just at your desk. We’ve taken the organic, hypnotic curves of a seashell and reimagined them in a liquid-silver finish. They are a sculptural twist on seaside nostalgia, distilled into a compact, high-shine design that commands attention without saying a word.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Studs</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11892855144751</id>
+      <title>Silver</title>
+      <s:price currency="USD">49.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11890735743279</id>
+    <published>2026-08-19T21:50:37-07:00</published>
+    <updated>2026-08-19T21:50:37-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/chevron-spear-drops"/>
+    <title>Chevron Spear Drops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/151_39fbc906-bd34-4329-ad25-e78f73c35e23.png?v=1769756452"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            65.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Chevron Spear Drops sharpen your look with a sleek, architectural silhouette inspired by ceremonial spears. Featuring a geometric chevron cutout and shimmering pavé crystals, they blend warrior energy with "old money" elegance—a bold, sculptural statement perfect for commanding any occasion.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Studs</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11890735743279</id>
+      <title>Default Title</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11890453020975</id>
+    <published>2026-08-19T21:50:34-07:00</published>
+    <updated>2026-08-19T21:50:34-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/dor-petal-studs"/>
+    <title>D&apos;Or Petal Studs</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/131_83fdf6a5-40d3-4052-8f5a-2e13713e2d4b.png?v=1769671581"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            59.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The D'Or Petal Studs reimagines the floral charm into a bold, crystal-encrusted centerpiece with a rebellious black stone at its core. They are the ultimate "fresh start" for your jewelry box, easily dressed up for a gala or down for a coffee run.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Studs</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11890453020975</id>
+      <title>Default Title</title>
+      <s:price currency="USD">59.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11888399974703</id>
+    <published>2026-08-19T21:50:32-07:00</published>
+    <updated>2026-08-19T21:50:32-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/siren-spiral-studs"/>
+    <title>Siren Gold Spiral Studs</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/101_e2c3ec60-c4eb-4a92-ba02-7abba55e75f7.png?v=1769678712"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            49.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Siren Gold Spiral Studs are giving serious "out of office" energy, even if you’re just at your desk. We’ve taken the organic, hypnotic curves of a seashell and reimagined them in a liquid-gold finish. They are a sculptural twist on seaside nostalgia, distilled into a compact, high-shine design that commands attention without saying a word.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Studs</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11888399974703</id>
+      <title>Gold</title>
+      <s:price currency="USD">49.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10265913065775</id>
+    <published>2026-08-19T21:49:45-07:00</published>
+    <updated>2026-08-19T21:49:45-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/pisces-clear-gems-earring-set"/>
+    <title>Pisces Clear Gems Earring Set</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Pisces_Earring_Set_Clear.jpg?v=1721594377"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            75.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div data-en-clipboard="true" data-pm-slice="1 1 []">Let the dreamy and delicate Pisces Clear Gems Earring Set elevate your ear game. Perfect for multiple piercings, this set features gorgeous clear sparkling CZ stones set in 14k gold vermeil. </div>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Studs</s:tag>
+    <s:tag>Vermeil</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10265913065775</id>
+      <title>Default Title</title>
+      <s:price currency="USD">75.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10265905070383</id>
+    <published>2026-08-19T21:49:42-07:00</published>
+    <updated>2026-08-19T21:49:42-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/dana-silver-double-chain-earrings"/>
+    <title>Dana Silver Double Chain Earrings</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Dana_Earrings_Silver.jpg?v=1721594379"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            49.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The perfect edgy take on connected chain studs, the Dana Silver Double Chain Earrings feature two chains: one chunky and one delicate, attached to a simple silver ball stud.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Studs</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10265905070383</id>
+      <title>Default Title</title>
+      <s:price currency="USD">49.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10265903399215</id>
+    <published>2026-08-19T21:49:41-07:00</published>
+    <updated>2026-08-19T21:49:41-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/cassie-silver-droplet-studs"/>
+    <title>Cassie Silver Droplet Studs</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/1_0265665e-6645-49d9-a2f4-d09005da2ea6.png?v=1766741097"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            49.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Sweet yet memorable, the Cassie Silver Droplet Studs are a perfect pair for the ultimate clean girl vibe. Pair with a ponytail for a polished preppy look, or toughen up its good girl image with a chunky chain necklace. Available in Sterling Silver.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Studs</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10265903399215</id>
+      <title>Default Title</title>
+      <s:price currency="USD">49.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10264966824239</id>
+    <published>2026-08-19T21:49:36-07:00</published>
+    <updated>2026-08-19T21:49:36-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/pisces-colorful-gems-earring-set"/>
+    <title>Pisces Colorful Gems Earring Set</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Pisces_Earring_Set_Color.jpg?v=1721594379"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            75.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div data-pm-slice="1 1 []" data-en-clipboard="true">Let the dreamy and delicate Pisces Colorful Gems Earring Set elevate your ear game. Perfect for multiple piercings, this set features gorgeous multicolored sparkling CZ stones set in 14k gold vermeil. </div>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Studs</s:tag>
+    <s:tag>Vermeil</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10264966824239</id>
+      <title>Default Title</title>
+      <s:price currency="USD">75.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10105554141487</id>
+    <published>2026-08-19T21:48:54-07:00</published>
+    <updated>2026-08-19T21:48:54-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/dana-gold-double-chain-earrings"/>
+    <title>Dana Gold Double Chain Earrings</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Dana_Earrings_Gold.jpg?v=1721594376"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            55.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The perfect edgy take on connected chain studs, the Dana Gold Double Chain Earrings feature two chains: one chunky and one delicate, attached to a simple gold ball stud.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Studs</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10105554141487</id>
+      <title>Default Title</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10092503073071</id>
+    <published>2026-08-19T21:48:47-07:00</published>
+    <updated>2026-08-19T21:48:47-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/cassie-gold-droplet-studs"/>
+    <title>Cassie Gold Droplet Studs</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/1_63bfdba9-d300-4f02-9ecf-4960cd38d084.png?v=1766741044"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            53.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Sweet yet memorable, the Cassie Gold Droplet Studs are a perfect pair for the ultimate clean girl vibe. Pair with a ponytail for a polished preppy look, or toughen up its good girl image with a chunky chain necklace. Available in 14k Gold Vermeil.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Studs</s:tag>
+    <s:tag>Vermeil</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10092503073071</id>
+      <title>Default Title</title>
+      <s:price currency="USD">53.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/9990298370351</id>
+    <published>2026-08-19T21:48:37-07:00</published>
+    <updated>2026-08-19T21:48:37-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/ryn-connected-chain-earrings"/>
+    <title>Ryn Connected Chain Earrings</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Ryn_Earrings.jpg?v=1721594378"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            70.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="UTF-8"><span>Dreamy marquise-shaped crystal studs are connected by two delicate chains to form this sparkling little number. Perfect for double piercings. Crafted in 14k Gold Vermeil.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Studs</s:tag>
+    <s:tag>Vermeil</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/9990298370351</id>
+      <title>Default Title</title>
+      <s:price currency="USD">70.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

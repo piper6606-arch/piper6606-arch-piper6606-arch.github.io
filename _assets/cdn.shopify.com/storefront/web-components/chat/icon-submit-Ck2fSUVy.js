@@ -1,0 +1,1 @@
+const s='<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewBox="0 0 16 16">\n  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25" d="M8 12.75v-9.5m0 0 4 4m-4-4-4 4"/>\n</svg>\n';export{s};

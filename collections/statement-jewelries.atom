@@ -1,0 +1,1008 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://ivymanorjewelry.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://ivymanorjewelry.com/collections/statement-jewelries.atom"/>
+  <title>Ivy Manor Jewelry</title>
+  <updated>2026-08-19T21:51:06-07:00</updated>
+  <author>
+    <name>Ivy Manor Jewelry</name>
+  </author>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12262068715823</id>
+    <published>2026-08-19T21:51:06-07:00</published>
+    <updated>2026-08-19T21:51:06-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/lily-pearl-bloom-silver-studs"/>
+    <title>Lily Pearl Bloom Silver Studs</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/74.png?v=1770610348"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            61.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Lily Pearl Bloom Gold Studs <span>bring high-fashion botanical romance to your ears. Featuring sculpted silver petals and a cascade of seed pearls, this bold floral design adds whimsical elegance to both edgy and dreamy looks.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12262068715823</id>
+      <title>Default Title</title>
+      <s:price currency="USD">61.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12262056526127</id>
+    <published>2026-08-19T21:51:05-07:00</published>
+    <updated>2026-08-19T21:51:05-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/lily-pearl-bloom-gold-studs"/>
+    <title>Lily Pearl Bloom Gold Studs</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/71.png?v=1770291813"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            61.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Lily Pearl Bloom Gold Studs bring high-fashion botanical romance to your ears. Featuring sculpted gold petals and a cascade of seed pearls, this bold floral design adds whimsical elegance to both edgy and dreamy looks.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12262056526127</id>
+      <title>Default Title</title>
+      <s:price currency="USD">61.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12261946491183</id>
+    <published>2026-08-19T21:51:03-07:00</published>
+    <updated>2026-08-19T21:51:03-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/veda-triple-silver-hoops"/>
+    <title>Veda Triple Silver Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/64.png?v=1770292067"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            68.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Veda Triple Silver Hoops <span>are a bold power piece that reimagines the classic chunky hoop. Three voluminous, tubular bands fan out into a single architectural shape, radiating serious “main character energy” as the perfect finish for a sharp blazer or sleek evening bun.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12261946491183</id>
+      <title>Default Title</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12261927452975</id>
+    <published>2026-08-19T21:51:02-07:00</published>
+    <updated>2026-08-19T21:51:02-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/veda-triple-gold-hoops"/>
+    <title>Veda Triple Gold Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/61_7918e47a-91b3-4014-b2bc-91b28a8828aa.png?v=1770291454"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            68.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Veda Triple Gold Hoops are a bold power piece that reimagines the classic chunky hoop. Three voluminous, tubular bands fan out into a single architectural shape, radiating serious “main character energy” as the perfect finish for a sharp blazer or sleek evening bun.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12261927452975</id>
+      <title>Default Title</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12261679857967</id>
+    <published>2026-08-19T21:51:01-07:00</published>
+    <updated>2026-08-19T21:51:01-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/trinity-illusion-silver-hoops"/>
+    <title>Trinity Illusion Silver Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor Jewelry</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/53.png?v=1770291228"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor Jewelry<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            58.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Trinity Illusion Silver Hoops deliver the perfect ear stack in one piece. Combining high-polish bands with a twisted-rope center, they create the curated look of three separate earrings—an “instant stack” that adds serious texture and dimension with effortless style.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Huggies</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12261679857967</id>
+      <title>Default Title</title>
+      <s:price currency="USD">58.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12261609865519</id>
+    <published>2026-08-19T21:51:00-07:00</published>
+    <updated>2026-08-19T21:51:00-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/trinity-illusion-gold-hoops"/>
+    <title>Trinity Illusion Gold Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor Jewelry</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/51_89a040f5-8f00-48cc-9866-ca6016b82219.png?v=1770290911"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor Jewelry<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            58.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Trinity Illusion Gold Hoops deliver the perfect ear stack in one piece. Combining high-polish bands with a twisted-rope center, they create the curated look of three separate earrings—an “instant stack” that adds serious texture and dimension with effortless style.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Huggies</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12261609865519</id>
+      <title>Default Title</title>
+      <s:price currency="USD">58.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12261216747823</id>
+    <published>2026-08-19T21:50:57-07:00</published>
+    <updated>2026-08-19T21:50:57-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/solstice-sculptural-silver-hoops"/>
+    <title>Solstice Sculptural Silver Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/33.png?v=1770290357"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Solstice Sculptural Silver Hoops <span>redefine “old money” elegance with a sculptural update of the classic lover’s knot. Featuring exaggerated proportions and a sleek architectural drop, their high-polish curves catch light for instant sophistication that transitions seamlessly from day to evening.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12261216747823</id>
+      <title>Default Title</title>
+      <s:price currency="USD">60.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12261042061615</id>
+    <published>2026-08-19T21:50:56-07:00</published>
+    <updated>2026-08-19T21:50:56-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/solstice-sculptural-gold-hoops"/>
+    <title>Solstice Sculptural Gold Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/31_35983620-a442-4dde-81c6-7bbf97593a22.png?v=1770289622"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Siena Twisted Gold Drop Earrings redefine “old money” elegance with a sculptural update of the classic lover’s knot. Featuring exaggerated proportions and a sleek architectural drop, their high-polish curves catch light for instant sophistication that transitions seamlessly from day to evening.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12261042061615</id>
+      <title>Default Title</title>
+      <s:price currency="USD">60.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12260141760815</id>
+    <published>2026-08-19T21:50:55-07:00</published>
+    <updated>2026-08-19T21:50:55-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/siena-twisted-silver-drop-earrings"/>
+    <title>Siena Twisted Silver Drop Earrings</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/13.png?v=1770288452"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Siena Twisted Silver Drop Earrings <span>offer an instant “old money” statement. We've reimagined the classic lover’s knot with exaggerated proportions and a sleek architectural drop, featuring chunky, high-polish curves that catch the light. This sculptural design delivers modern sophistication, easily transitioning from a boardroom blazer to evening wear.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12260141760815</id>
+      <title>Default Title</title>
+      <s:price currency="USD">60.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12260071801135</id>
+    <published>2026-08-19T21:50:54-07:00</published>
+    <updated>2026-08-19T21:50:54-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/siena-twisted-gold-drop-earrings"/>
+    <title>Siena Twisted Gold Drop Earrings</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/11_4db22887-75fc-4f8e-b571-cc2b0ad2d348.png?v=1770287731"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Siena Twisted Gold Drop Earrings offer an instant “old money” statement. We've reimagined the classic lover’s knot with exaggerated proportions and a sleek architectural drop, featuring chunky, high-polish curves that catch the light. This sculptural design delivers modern sophistication, easily transitioning from a boardroom blazer to evening wear.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12260071801135</id>
+      <title>Default Title</title>
+      <s:price currency="USD">60.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11895333781807</id>
+    <published>2026-08-19T21:50:51-07:00</published>
+    <updated>2026-08-19T21:50:51-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/corflune-watchband-bracelet-copy"/>
+    <title>Corflune Silver Watchband Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/233.png?v=1769596661"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            73.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Corflune Silver Watchband Bracelet is your new main-character statement. We’ve reimagined the classic triple-link watch strap into a fluid silver band, toughening up the look with a sparkling pavé heart and a polished silver charm. It’s a fresh, bold take on the charm bracelet that stacks like a dream and brings a sophisticated, "old money" edge to any outfit.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11895333781807</id>
+      <title>Silver</title>
+      <s:price currency="USD">73.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11894880600367</id>
+    <published>2026-08-19T21:50:50-07:00</published>
+    <updated>2026-08-19T21:50:50-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/prism-silver-bangle"/>
+    <title>Prism Silver Bangle</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/264.png?v=1769487637"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            73.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Reimagining the classic bangle for today, this sleek flat-edge design is studded with a constellation of vibrant gemstones. Available in cool shining silver, each band catches the light with every gesture, flashing captivating hues of purple, amber, and ruby red.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11894880600367</id>
+      <title>Silver</title>
+      <s:price currency="USD">73.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11894242509103</id>
+    <published>2026-08-19T21:50:45-07:00</published>
+    <updated>2026-08-19T21:50:45-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/corflune-silver-mesh-necklace"/>
+    <title>Corflune Silver Mesh Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/423.png?v=1769505135"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            77.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Corflune Silver Mesh Necklace is your new main-character statement. We’ve reimagined the classic Mesh-link into a fluid gold band, toughening up the look with a sparkling pavé heart and a polished gold charm. It’s a fresh, bold take on the charm necklace that stacks like a dream and brings a sophisticated, "old money" edge to any outfit</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Necklace</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11894242509103</id>
+      <title>Silver</title>
+      <s:price currency="USD">77.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11892920254767</id>
+    <published>2026-08-19T21:50:42-07:00</published>
+    <updated>2026-08-19T21:50:42-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/amour-silver-asymmetric-drops"/>
+    <title>Amour Silver Asymmetric Drops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/93_63fd8188-48a4-4014-becd-8d14e7c7e45d.png?v=1769755843"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            58.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Amour Silver Asymmetric Drops prove that perfectly mismatched is a power move. This duo reimagines the heart motif with a high-fashion glitch, pairing a tiered heart-and-crystal chandelier with a shortened version for effortless "cool girl" energy. Featuring oval-cut crystals and luminous heart inlays in buttery Silver, it sharpens classic femininity with a sculptural edge.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11892920254767</id>
+      <title>Silver</title>
+      <s:price currency="USD">58.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11892635894063</id>
+    <published>2026-08-19T21:50:38-07:00</published>
+    <updated>2026-08-19T21:50:38-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/solar-flare-silver-hoops"/>
+    <title>Solar Flare Silver Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/143_2cedf4c9-8cb6-49a1-b1e4-c62d3053ab4e.png?v=1769671414"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            62.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Solar Flare Hoops radiate main character energy, reimagining the classic chunky hoop with deep, sunburst-inspired ridges that catch and throw light. This sculptural, bold design offers a modern take on the statement hoop with an intentionally irregular, "found object" luxury feel—instantly elevating any look with its substantial presence.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11892635894063</id>
+      <title>Default Title</title>
+      <s:price currency="USD">62.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11890585174319</id>
+    <published>2026-08-19T21:50:35-07:00</published>
+    <updated>2026-08-19T21:50:35-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/solar-flare-hoops"/>
+    <title>Solar Flare Gold Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/141_22fdfb13-a0dc-4958-9a66-ffefcb5fe91f.png?v=1769671494"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            62.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Solar Flare Gold Hoops radiate main character energy, reimagining the classic chunky hoop with deep, sunburst-inspired ridges that catch and throw light. This sculptural, bold design offers a modern take on the statement hoop with an intentionally irregular, "found object" luxury feel—instantly elevating any look with its substantial presence.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Hoops</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11890585174319</id>
+      <title>Gold</title>
+      <s:price currency="USD">62.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11887739044143</id>
+    <published>2026-08-19T21:50:31-07:00</published>
+    <updated>2026-08-19T21:50:31-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/amour-asymmetric-drops"/>
+    <title>Amour Gold Asymmetric Drops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/91_61d4164d-1d83-400b-9fb9-dc203a40f2d9.png?v=1769755826"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            58.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Amour Gold Asymmetric Drops prove that perfectly mismatched is a power move. This duo reimagines the heart motif with a high-fashion glitch, pairing a tiered heart-and-crystal chandelier with a shortened version for effortless "cool girl" energy. Featuring oval-cut crystals and luminous heart inlays in buttery gold, it sharpens classic femininity with a sculptural edge.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11887739044143</id>
+      <title>Gold</title>
+      <s:price currency="USD">58.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11885226918191</id>
+    <published>2026-08-19T21:50:28-07:00</published>
+    <updated>2026-08-19T21:50:28-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/origami-fold-ring"/>
+    <title>Origami Gold Fold Ring</title>
+    <s:type>Rings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/301_7180cdd2-34c5-4b6b-aa48-3104c750001e.png?v=1769669955"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Rings<br>
+        <strong>Price: </strong>
+            65.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Origami Fold Ring redefines basics with bold geometry, transforming the classic wrap design into a modern sculpture. Its polished gold-toned bands appear to “fold” over the finger, accented with shimmering zircon sections, creating a sculptural cocktail ring that catches every light and layers like modern art.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Gold</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11885226918191</id>
+      <title>6 / Gold</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11885226918191</id>
+      <title>7 / Gold</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11885226918191</id>
+      <title>8 / Gold</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11884909953327</id>
+    <published>2026-08-19T21:50:26-07:00</published>
+    <updated>2026-08-19T21:50:26-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/gilded-petal-ring"/>
+    <title>Gilded Gold Petal Ring</title>
+    <s:type>Rings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/291_466ed3a0-1f41-468f-bd09-55dc101bf5ca.png?v=1770000700"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Rings<br>
+        <strong>Price: </strong>
+            67.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Gilded Gold Petal Ring delivers “main character energy” with a bold, sculptural twist. It reimagines the floral motif into an abstract, wing-like petal, crafted from high-shine gold-toned steel and encrusted with pavé white zircons. This oversized design acts as modern armor, confidently subverting delicate stereotypes.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Gold</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11884909953327</id>
+      <title>7 / Gold</title>
+      <s:price currency="USD">67.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11884103205167</id>
+    <published>2026-08-19T21:50:24-07:00</published>
+    <updated>2026-08-19T21:50:24-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/tessera-multi-band-ring"/>
+    <title>Tessera Gold Multi-Band Ring</title>
+    <s:type>Rings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/321_0928e871-e5b4-421b-900c-c0422441b770.png?v=1770000720"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Rings<br>
+        <strong>Price: </strong>
+            75.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Tessera Multi-Band Ring delivers serious “main character energy.” It reimagines the classic stack with four interlocking, gold-toned bands, punctuated by crisp white and deep emerald zircons. This engineered piece is a modern architectural statement—replacing the clutter of multiple rings with one high-shine, perfectly curated design.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Gold</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11884103205167</id>
+      <title>7 / Gold</title>
+      <s:price currency="USD">75.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11851445272879</id>
+    <published>2026-08-19T21:50:17-07:00</published>
+    <updated>2026-08-19T21:50:17-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/corflune-mesh-necklace"/>
+    <title>Corflune Gold Mesh Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/421.png?v=1769505135"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            77.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Corflune Gold Mesh Necklace is your new main-character statement. We’ve reimagined the classic Mesh-link into a fluid gold band, toughening up the look with a sparkling pavé heart and a polished gold charm. It’s a fresh, bold take on the charm necklace that stacks like a dream and brings a sophisticated, "old money" edge to any outfit</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11851445272879</id>
+      <title>Gold</title>
+      <s:price currency="USD">77.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11804141486383</id>
+    <published>2026-08-19T21:50:07-07:00</published>
+    <updated>2026-08-19T21:50:07-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/prism-bangle"/>
+    <title>Prism Bangle</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/263.png?v=1769415937"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            73.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Reimagining the classic bangle for today, this sleek flat-edge design is studded with a constellation of vibrant gemstones. Available in warm yellow gold, each band catches the light with every gesture, flashing captivating hues of purple, amber, and ruby red.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11804141486383</id>
+      <title>Gold</title>
+      <s:price currency="USD">73.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11801801490735</id>
+    <published>2026-08-19T21:50:04-07:00</published>
+    <updated>2026-08-19T21:50:04-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/corflune-watchband-bracelet"/>
+    <title>Corflune Gold Watchband Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/231_2ed4e29c-fd68-4ea8-95f9-579903b3a15e.png?v=1769672505"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            73.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Corflune Gold Watchband Bracelet is your new main-character statement. We’ve reimagined the classic triple-link watch strap into a fluid gold band, toughening up the look with a sparkling pavé heart and a polished gold charm. It’s a fresh, bold take on the charm bracelet that stacks like a dream and brings a sophisticated, "old money" edge to any outfit.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11801801490735</id>
+      <title>Gold</title>
+      <s:price currency="USD">73.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11801350603055</id>
+    <published>2026-08-19T21:50:03-07:00</published>
+    <updated>2026-08-19T21:50:03-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/trinity-scale-bangle"/>
+    <title>Trinity Scale Bangle</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/221_81f44044-1605-4d23-a30c-492f7c2ccb7a.png?v=1769748467"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            75.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Trinity Scale Bangle is the ultimate power move for your wrist. We’ve reimagined the classic cuff with a bold, bypass design of geometric "scales" that toughens and modernizes traditional sparkle. Drenched in gold and pavé-set crystals, its sculptural silhouette catches the light with every move.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11801350603055</id>
+      <title>Default Title</title>
+      <s:price currency="USD">75.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10278216335663</id>
+    <published>2026-08-19T21:49:57-07:00</published>
+    <updated>2026-08-19T21:49:57-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/blair-silver-baguette-chain-necklace"/>
+    <title>Blair Silver Baguette Chain Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Blair_Silver_Necklace.jpg?v=1722365887"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            77.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Blair Silver Baguette Chain Necklace is giving serious main character energy, in the best way. Made with a chunky paperclip chain and beautiful baguette-cut CZ stones with a sleek toggle clasp. </p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Chain Necklace</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10278216335663</id>
+      <title>Default Title</title>
+      <s:price currency="USD">77.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

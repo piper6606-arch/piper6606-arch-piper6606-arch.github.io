@@ -1,0 +1,998 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://ivymanorjewelry.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://ivymanorjewelry.com/collections/bracelets.atom"/>
+  <title>Ivy Manor Jewelry</title>
+  <updated>2026-08-19T21:51:08-07:00</updated>
+  <author>
+    <name>Ivy Manor Jewelry</name>
+  </author>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12444377121071</id>
+    <published>2026-08-19T21:51:08-07:00</published>
+    <updated>2026-08-19T21:51:08-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/astral-silver-bangle"/>
+    <title>Astral Silver Bangle</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/461.png?v=1770609221"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            72.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Astral Silver Bangle reimagines the star motif as a sleek, architectural cuff. Featuring a hidden hinge, a pavé-set star, and a trail of crystals, it catches light from every angle—wear solo for cosmic magic or stack for maximum impact.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12444377121071</id>
+      <title>Default Title</title>
+      <s:price currency="USD">72.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12444222226735</id>
+    <published>2026-08-19T21:51:07-07:00</published>
+    <updated>2026-08-19T21:51:07-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/the-azure-flora-bracelet"/>
+    <title>Azure Flora Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/451_aad005d1-9254-4321-b6f5-dc046b8752af.png?v=1770608804"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            70.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Azure Flora Bracelet captures “vacation mode” energy by reimagining vintage florals with an ombre gradient of crystals, shifting from deep sapphire to electric teal on a luxe gold-tone finish. These ocean-inspired petals catch the light with every movement, offering the perfect pop of color for any moment.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12444222226735</id>
+      <title>Default Title</title>
+      <s:price currency="USD">70.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11895680827695</id>
+    <published>2026-08-19T21:50:53-07:00</published>
+    <updated>2026-08-19T21:50:53-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/chroma-green-tennis-bracelet"/>
+    <title>Chroma Green Tennis Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/201.png?v=1769488050"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            63.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Giving serious old-money energy with a rebellious edge, we’ve reimagined the classic tennis style with a continuous stream of vibrant, wear it solo or layered to instantly elevate your look from basic to iconic.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11895680827695</id>
+      <title>Green</title>
+      <s:price currency="USD">63.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11895333781807</id>
+    <published>2026-08-19T21:50:51-07:00</published>
+    <updated>2026-08-19T21:50:51-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/corflune-watchband-bracelet-copy"/>
+    <title>Corflune Silver Watchband Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/233.png?v=1769596661"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            73.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Corflune Silver Watchband Bracelet is your new main-character statement. We’ve reimagined the classic triple-link watch strap into a fluid silver band, toughening up the look with a sparkling pavé heart and a polished silver charm. It’s a fresh, bold take on the charm bracelet that stacks like a dream and brings a sophisticated, "old money" edge to any outfit.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11895333781807</id>
+      <title>Silver</title>
+      <s:price currency="USD">73.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11894880600367</id>
+    <published>2026-08-19T21:50:50-07:00</published>
+    <updated>2026-08-19T21:50:50-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/prism-silver-bangle"/>
+    <title>Prism Silver Bangle</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/264.png?v=1769487637"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            73.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Reimagining the classic bangle for today, this sleek flat-edge design is studded with a constellation of vibrant gemstones. Available in cool shining silver, each band catches the light with every gesture, flashing captivating hues of purple, amber, and ruby red.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11894880600367</id>
+      <title>Silver</title>
+      <s:price currency="USD">73.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11805059350831</id>
+    <published>2026-08-19T21:50:08-07:00</published>
+    <updated>2026-08-19T21:50:08-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/amulet-clover-bracelet"/>
+    <title>Amulet Clover Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Gemini_Generated_Image_guu32eguu32eguu3.png?v=1769418344"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            52.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Amulet Clover Bracelet is your daily dose of "everything is falling into place" energy. Forget the clunky charms of the past; this delicate yet resilient chain is studded with precision-set zircon that catches the light like a subtle wink.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11805059350831</id>
+      <title>Default Title</title>
+      <s:price currency="USD">52.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11804141486383</id>
+    <published>2026-08-19T21:50:07-07:00</published>
+    <updated>2026-08-19T21:50:07-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/prism-bangle"/>
+    <title>Prism Bangle</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/263.png?v=1769415937"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            73.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Reimagining the classic bangle for today, this sleek flat-edge design is studded with a constellation of vibrant gemstones. Available in warm yellow gold, each band catches the light with every gesture, flashing captivating hues of purple, amber, and ruby red.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11804141486383</id>
+      <title>Gold</title>
+      <s:price currency="USD">73.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11803355119919</id>
+    <published>2026-08-19T21:50:06-07:00</published>
+    <updated>2026-08-19T21:50:06-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/monarch-curb-bracelet"/>
+    <title>Monarch Curb Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/252.png?v=1769413980"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            55.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Monarch Curb Bracelet reinvents delicate butterfly charm with bold attitude. A vibrant green and black oil drip charm is set within a substantial gold curb chain, balancing intricate detail with a chunky silhouette. This edgy, nature-inspired piece stacks powerfully or shines solo, letting your intuition take flight.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11803355119919</id>
+      <title>Default Title</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11801801490735</id>
+    <published>2026-08-19T21:50:04-07:00</published>
+    <updated>2026-08-19T21:50:04-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/corflune-watchband-bracelet"/>
+    <title>Corflune Gold Watchband Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/231_2ed4e29c-fd68-4ea8-95f9-579903b3a15e.png?v=1769672505"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            73.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Corflune Gold Watchband Bracelet is your new main-character statement. We’ve reimagined the classic triple-link watch strap into a fluid gold band, toughening up the look with a sparkling pavé heart and a polished gold charm. It’s a fresh, bold take on the charm bracelet that stacks like a dream and brings a sophisticated, "old money" edge to any outfit.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11801801490735</id>
+      <title>Gold</title>
+      <s:price currency="USD">73.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11801350603055</id>
+    <published>2026-08-19T21:50:03-07:00</published>
+    <updated>2026-08-19T21:50:03-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/trinity-scale-bangle"/>
+    <title>Trinity Scale Bangle</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/221_81f44044-1605-4d23-a30c-492f7c2ccb7a.png?v=1769748467"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            75.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Trinity Scale Bangle is the ultimate power move for your wrist. We’ve reimagined the classic cuff with a bold, bypass design of geometric "scales" that toughens and modernizes traditional sparkle. Drenched in gold and pavé-set crystals, its sculptural silhouette catches the light with every move.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11801350603055</id>
+      <title>Default Title</title>
+      <s:price currency="USD">75.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11801139314991</id>
+    <published>2026-08-19T21:50:02-07:00</published>
+    <updated>2026-08-19T21:50:02-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/forever-star-bracelet"/>
+    <title>Forever Star Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/441.png?v=1769410807"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            59.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>We’ve reimagined the classic childhood ID plate with a sleek, polished curve engraved with "Happy Forever" and paired it with a dainty, 18k gold-toned cable chain and a 3D celestial star charm, giving major "sentimental but make it fashion" energy.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11801139314991</id>
+      <title>Default Title</title>
+      <s:price currency="USD">59.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11798397747503</id>
+    <published>2026-08-19T21:50:01-07:00</published>
+    <updated>2026-08-19T21:50:01-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/luna-dual-row-bracelet"/>
+    <title>Luna Dual-Row Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/212.png?v=1769404188"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            66.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>We’ve modernized the classic tennis look by pairing a row of sparkling, brilliant-cut crystals with a sleek, polished silver bead chain for a fresh, layered effect. This double-strand design is built to catch the light from every angle, giving you effortless "main character" brilliance.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11798397747503</id>
+      <title>Default Title</title>
+      <s:price currency="USD">66.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11797094564143</id>
+    <published>2026-08-19T21:49:59-07:00</published>
+    <updated>2026-08-19T21:49:59-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/chroma-tennis-bracelet"/>
+    <title>Chroma Purple Tennis Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/202.png?v=1769410748"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            63.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Giving serious old-money energy with a rebellious edge, we’ve reimagined the classic tennis style with a continuous stream of vibrant, wear it solo or layered to instantly elevate your look from basic to iconic.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11797094564143</id>
+      <title>Purple</title>
+      <s:price currency="USD">63.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10275748774191</id>
+    <published>2026-08-19T21:49:52-07:00</published>
+    <updated>2026-08-19T21:49:52-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/blair-silver-baguette-chain-bracelet"/>
+    <title>Blair Silver Baguette Chain Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Blair_Bracelet_Silver.jpg?v=1722130904"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            67.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Blair Silver Baguette Chain Bracelet is giving serious main character energy. Made with a chunky paperclip chain and baguette-cut CZ stones with a sleek toggle clasp.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10275748774191</id>
+      <title>Default Title</title>
+      <s:price currency="USD">67.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10275747922223</id>
+    <published>2026-08-19T21:49:51-07:00</published>
+    <updated>2026-08-19T21:49:51-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/eva-rose-gold-solitaire-chain-bracelet"/>
+    <title>Cora Dual-Chain Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/2_6ae82438-a2f3-4ec2-83a9-63ec541e314e.png?v=1766730602"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            67.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Cora Dual-Chain Bracelet reimagines classic romance with a modern edge. A bold, polished rectangular link meets a delicate trace chain, connected by a luminous faux pearl cradled in a heart charm. This perfect balance of strong and sweet is your ultimate everyday statement piece.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Rose Gold</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10275747922223</id>
+      <title>Default Title</title>
+      <s:price currency="USD">67.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10275747397935</id>
+    <published>2026-08-19T21:49:49-07:00</published>
+    <updated>2026-08-19T21:49:49-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/eva-silver-solitaire-chain-bracelet"/>
+    <title>Eva Silver Solitaire Chain Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Eva_Bracelet_SIlver.jpg?v=1722130904"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            50.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Sometimes a dainty piece is really the standout. The Eva Silver Solitaire Chain Bracelet features a sparkling CZ stone linked to a silver cable chain. Stack with our Blake Tennis Bracelet, or sparkle solo if you're feeling subtle. </p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10275747397935</id>
+      <title>Default Title</title>
+      <s:price currency="USD">50.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10275710927151</id>
+    <published>2026-08-19T21:49:48-07:00</published>
+    <updated>2026-08-19T21:49:48-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/blake-silver-tennis-bracelet"/>
+    <title>Blake Silver Tennis Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Blake_Bracelet_Silver.jpg?v=1722130904"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Blake Gold Tennis Bracelet is the perfect wear everyday bracelet! Featuring a row of sparkling CZ diamonds set against a silver chain. Dazzling enough to add a pop to any look. </span></p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10275710927151</id>
+      <title>Default Title</title>
+      <s:price currency="USD">60.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10275710075183</id>
+    <published>2026-08-19T21:49:47-07:00</published>
+    <updated>2026-08-19T21:49:47-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/saint-silver-curb-chain-bracelet"/>
+    <title>Saint Silver Curb Chain Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/1_369faf20-63cb-43fb-b919-cd0f29cd09ec.png?v=1766731348"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Saint Silver Curb Chain Bracelet is a classic statement piece. The chunky links give it a weight and heft that makes it ideal for dressing up a casual outfit and perfect for layering with daintier, smaller pieces.</span></p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10275710075183</id>
+      <title>Default Title</title>
+      <s:price currency="USD">60.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10143102337327</id>
+    <published>2026-08-19T21:49:15-07:00</published>
+    <updated>2026-08-19T21:49:15-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/blair-baguette-chain-bracelet"/>
+    <title>Blair Gold Baguette Chain Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Blair_Bracelet_Gold.jpg?v=1722130905"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            65.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Blair Gold Baguette Chain Bracelet is giving serious main character energy. Made with a chunky paperclip chain and baguette-cut CZ stones with a sleek toggle clasp.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10143102337327</id>
+      <title>Default Title</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10143082316079</id>
+    <published>2026-08-19T21:49:14-07:00</published>
+    <updated>2026-08-19T21:49:14-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/eva-gold-solitaire-chain-bracelet"/>
+    <title>Eva Gold Solitaire Chain Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Eva_Bracelet_Gold.jpg?v=1722130904"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            50.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Sometimes a dainty piece is really the standout. The Eva Gold Solitaire Chain Bracelet features a sparkling CZ stone linked to a gold cable chain. Stack with our Blake Tennis Bracelet, or sparkle solo if you're feeling subtle. </p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10143082316079</id>
+      <title>Default Title</title>
+      <s:price currency="USD">50.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10143075467567</id>
+    <published>2026-08-19T21:49:13-07:00</published>
+    <updated>2026-08-19T21:49:13-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/blake-tennis-bracelet"/>
+    <title>Blake Gold Tennis Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Blake_Bracelet_Gold.jpg?v=1722130904"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            65.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Blake Gold Tennis Bracelet is the perfect wear everyday bracelet! Featuring a row of sparkling CZ diamonds set against a 14k gold-plated chain. Dazzling enough to add a pop to any look. </span></p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10143075467567</id>
+      <title>Default Title</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10137629327663</id>
+    <published>2026-08-19T21:49:12-07:00</published>
+    <updated>2026-08-19T21:49:12-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/ariel-pearl-gold-bracelet"/>
+    <title>Ariel Pearl &amp; Gold Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Ariel_Bracelet.jpg?v=1722130901"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            65.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Ariel Pearl &amp; Gold Bracelet is so charming, you might catch feelings. Lustrous freshwater pearls are held together by a sleek gold toggle clasp. Pair it with the Ariel Pearl &amp; Gold Necklace for maximum elegance.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10137629327663</id>
+      <title>Default Title</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10137627918639</id>
+    <published>2026-08-19T21:49:10-07:00</published>
+    <updated>2026-08-19T21:49:10-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/rue-paperclip-chain-bracelet"/>
+    <title>Rue Paperclip Chain Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Rue_Bracelet_1.jpg?v=1722130906"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Classic, but fresh. The Rue Paperclip Chain Bracelet features a highlight silver link on a gold paperclip chain for a sleek layering piece to elevate your arm stack. Feels like future nostalgia.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10137627918639</id>
+      <title>Default Title</title>
+      <s:price currency="USD">60.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10137616580911</id>
+    <published>2026-08-19T21:49:09-07:00</published>
+    <updated>2026-08-19T21:49:09-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/gia-cuban-link-bracelet"/>
+    <title>Gia Cuban Link Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Gia_Bracelet.jpg?v=1722130905"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Gia Cuban Link Bracelet is giving tough but sweet Miami mami. This chunky gold chain is the ultimate statement piece that can elevate any basic outfit. Pair with chubby gold hoops and slim stacking rings. </p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10137616580911</id>
+      <title>Default Title</title>
+      <s:price currency="USD">60.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10137571098927</id>
+    <published>2026-08-19T21:49:08-07:00</published>
+    <updated>2026-08-19T21:49:08-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/piper-woven-link-bracelet"/>
+    <title>Piper Woven Link Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/2_23001809-ee1b-45a2-a87b-d57a1ab597ef.png?v=1766738808"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Mom, I am a rich man. The Piper Woven Link Bracelet makes an old money statement in a fresh, new money way. The <span>textured mesh link chain adds depth and composition.</span></p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10137571098927</id>
+      <title>Default Title</title>
+      <s:price currency="USD">60.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

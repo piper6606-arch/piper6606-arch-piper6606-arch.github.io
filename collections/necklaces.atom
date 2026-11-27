@@ -1,0 +1,1032 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://ivymanorjewelry.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://ivymanorjewelry.com/collections/necklaces.atom"/>
+  <title>Ivy Manor Jewelry</title>
+  <updated>2026-08-19T21:50:49-07:00</updated>
+  <author>
+    <name>Ivy Manor Jewelry</name>
+  </author>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11894794912047</id>
+    <published>2026-08-19T21:50:49-07:00</published>
+    <updated>2026-08-19T21:50:49-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/chroma-green-tennis-necklace"/>
+    <title>Chroma Green Tennis Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/343.png?v=1769589705"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            73.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Giving serious old-money energy with a rebellious edge, we’ve reimagined the classic tennis style with a continuous stream of vibrant, wear it solo or layered to instantly elevate your look from basic to iconic.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11894794912047</id>
+      <title>Green</title>
+      <s:price currency="USD">73.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11894758441263</id>
+    <published>2026-08-19T21:50:48-07:00</published>
+    <updated>2026-08-19T21:50:48-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/chroma-clear-tennis-necklace"/>
+    <title>Chroma Clear Tennis Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/342.png?v=1769589705"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            73.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Giving serious old-money energy with a rebellious edge, we’ve reimagined the classic tennis style with a continuous stream of vibrant, wear it solo or layered to instantly elevate your look from basic to iconic.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11894758441263</id>
+      <title>Clear</title>
+      <s:price currency="USD">73.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11894439641391</id>
+    <published>2026-08-19T21:50:47-07:00</published>
+    <updated>2026-08-19T21:50:47-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/lumina-silver-toggle-pendant-necklace"/>
+    <title>Lumina Silver Toggle Pendant Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/363.png?v=1769509117"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            68.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Reimagining timeless mother-of-pearl, this rectangular pendant is paired with a bold silver paperclip chain and a front-facing toggle clasp. The high-contrast design creates a structured silhouette, catching light with a dreamy, iridescent glow for a modern statement.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11894439641391</id>
+      <title>Silver</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11894242509103</id>
+    <published>2026-08-19T21:50:45-07:00</published>
+    <updated>2026-08-19T21:50:45-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/corflune-silver-mesh-necklace"/>
+    <title>Corflune Silver Mesh Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/423.png?v=1769505135"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            77.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Corflune Silver Mesh Necklace is your new main-character statement. We’ve reimagined the classic Mesh-link into a fluid gold band, toughening up the look with a sparkling pavé heart and a polished gold charm. It’s a fresh, bold take on the charm necklace that stacks like a dream and brings a sophisticated, "old money" edge to any outfit</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Necklace</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11894242509103</id>
+      <title>Silver</title>
+      <s:price currency="USD">77.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11853086097711</id>
+    <published>2026-08-19T21:50:23-07:00</published>
+    <updated>2026-08-19T21:50:23-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/veriditas-muse-necklace"/>
+    <title>Veriditas Muse Necklace</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/401.png?v=1769508705"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            61.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Veriditas Muse Necklace reimagines heirloom elegance with a rhythmic strand of green aventurine cylinders and white pearls, linked by a shimmering gold chain. This modern design balances serene texture with architectural strength—perfect for stacking or as a grounded solo statement.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11853086097711</id>
+      <title>Default Title</title>
+      <s:price currency="USD">61.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11852872188207</id>
+    <published>2026-08-19T21:50:22-07:00</published>
+    <updated>2026-08-19T21:50:22-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/celestial-charm-necklace"/>
+    <title>Celestial Charm Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/413_0e168783-f519-4d59-ae19-c7ec612c2c07.png?v=1769674267"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            55.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Celestial Charm Necklace reimagines the talisman with a deep emerald green stone flanked by gold starbursts and crystal droplets. This  design toughens a classic chain, creating a delicate yet powerful focal point perfect for layering or wearing solo.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11852872188207</id>
+      <title>Default Title</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11852621054255</id>
+    <published>2026-08-19T21:50:21-07:00</published>
+    <updated>2026-08-19T21:50:21-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/prism-bead-necklace"/>
+    <title>Prism Bead Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/432.png?v=1769507856"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            58.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Prism Bead Necklace reimagines the beaded necklace with a sleek gold satellite chain accented by vibrant turquoise, crimson, and amber stones. This modern, sculptural piece offers a polished pop of color, designed to catch the light and elevate any neutral stack.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11852621054255</id>
+      <title>15.7+1.9inchs</title>
+      <s:price currency="USD">58.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11852621054255</id>
+      <title>12.3+1.9inchs</title>
+      <s:price currency="USD">58.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11852404031791</id>
+    <published>2026-08-19T21:50:19-07:00</published>
+    <updated>2026-08-19T21:50:19-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/amulet-clover-necklace"/>
+    <title>Amulet Clover Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/391_8156eddd-77df-403e-9b54-4b8264ad91ae.png?v=1769507237"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            59.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Amulet Clover Necklace is your daily dose of "everything is falling into place" energy. Forget the clunky charms of the past; this delicate yet resilient chain is studded with precision-set zircon that catches the light like a subtle wink.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11852404031791</id>
+      <title>Default Title</title>
+      <s:price currency="USD">59.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11851668062511</id>
+    <published>2026-08-19T21:50:18-07:00</published>
+    <updated>2026-08-19T21:50:18-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/etoile-pearl-necklace"/>
+    <title>Etoile Pearl Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/451.png?v=1769506405"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            81.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="ds-message _63c77b1">
+<div class="ds-markdown">
+<p class="ds-markdown-paragraph"><span>The Etoile Pearl Necklace reimagines classic pearls with open-work gold "X" charms, creating a rhythmic contrast between organic luster and sharp geometry. This celestial design offers a fresh, edgy twist—perfect for stacking or wearing solo for an elevated, ethereal look.</span></p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11851668062511</id>
+      <title>Default Title</title>
+      <s:price currency="USD">81.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11851445272879</id>
+    <published>2026-08-19T21:50:17-07:00</published>
+    <updated>2026-08-19T21:50:17-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/corflune-mesh-necklace"/>
+    <title>Corflune Gold Mesh Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/421.png?v=1769505135"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            77.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Corflune Gold Mesh Necklace is your new main-character statement. We’ve reimagined the classic Mesh-link into a fluid gold band, toughening up the look with a sparkling pavé heart and a polished gold charm. It’s a fresh, bold take on the charm necklace that stacks like a dream and brings a sophisticated, "old money" edge to any outfit</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11851445272879</id>
+      <title>Gold</title>
+      <s:price currency="USD">77.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11850819207471</id>
+    <published>2026-08-19T21:50:16-07:00</published>
+    <updated>2026-08-19T21:50:16-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/dor-petal-necklace"/>
+    <title>D&apos;Or Petal Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/01.png?v=1769507711"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            59.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The D'Or Petal Necklace reimagines the floral charm into a bold, crystal-encrusted centerpiece with a rebellious black stone at its core. This delicate yet commanding piece delivers high-fashion heiress energy, perfect for elevating a plunging neckline or toughening up an oversized blazer.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11850819207471</id>
+      <title>Default Title</title>
+      <s:price currency="USD">59.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11849952395567</id>
+    <published>2026-08-19T21:50:14-07:00</published>
+    <updated>2026-08-19T21:50:14-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/nocturne-toggle-strand"/>
+    <title>Nocturne Toggle Strand</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/381.png?v=1769503174"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            78.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Nocturne Toggle Strand is the ultimate power move for your jewelry capsule, delivering serious "main character" intensity. We alternating smooth, ink-black Agate beads with high-shine gold spacers for a rhythmic, bold aesthetic. This piece isn't just an accessory—it’s a modern reinterpretation of classic dark elegance ，shows a confident, edgy statement.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11849952395567</id>
+      <title>Default Title</title>
+      <s:price currency="USD">78.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11849063006511</id>
+    <published>2026-08-19T21:50:13-07:00</published>
+    <updated>2026-08-19T21:50:13-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/chroma-heart-necklace"/>
+    <title>Chroma Heart Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/372_6bc52c8d-c66f-4b05-8677-7a4bf58b2c3b.png?v=1769571933"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            73.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Chroma Heart Necklace reimagines the classic pendant with vibrant, faceted gemstones in sapphire and colorless hues, set along a delicate gold chain. Nestled between textured charms, each heart creates a dreamy yet modern aesthetic—perfect for layering or wearing solo as a fresh take on nostalgic charm.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11849063006511</id>
+      <title>Clear</title>
+      <s:price currency="USD">73.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11849063006511</id>
+      <title>Blue</title>
+      <s:price currency="USD">73.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11848930722095</id>
+    <published>2026-08-19T21:50:12-07:00</published>
+    <updated>2026-08-19T21:50:12-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/lumina-toggle-pendant-necklace"/>
+    <title>Lumina Gold Toggle Pendant Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/361.png?v=1769501578"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            68.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Reimagining timeless mother-of-pearl, this rectangular pendant is paired with a bold gold paperclip chain and a front-facing toggle clasp. The high-contrast design creates a structured silhouette, catching light with a dreamy, iridescent glow for a modern statement.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11848930722095</id>
+      <title>Gold</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11848707670319</id>
+    <published>2026-08-19T21:50:11-07:00</published>
+    <updated>2026-08-19T21:50:11-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/willow-droplet-necklace"/>
+    <title>Willow Droplet Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/351.png?v=1769500928"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            69.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Willow Droplet Necklace is the ultimate layering piece you’ve been waiting for, designed to bring effortless, dreamy energy to your everyday rotation. We reimagined the traditional charm necklace by scattering vibrant, pear-cut stones along a dainty gold chain, mimicking the organic flow of dew drops on a vine.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11848707670319</id>
+      <title>Green</title>
+      <s:price currency="USD">69.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11848707670319</id>
+      <title>Pink</title>
+      <s:price currency="USD">69.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11847258538287</id>
+    <published>2026-08-19T21:50:09-07:00</published>
+    <updated>2026-08-19T21:50:09-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/chroma-tennis-necklace"/>
+    <title>Chroma Purple Tennis Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/005.png?v=1769589705"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            73.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Giving serious old-money energy with a rebellious edge, we’ve reimagined the classic tennis style with a continuous stream of vibrant, wear it solo or layered to instantly elevate your look from basic to iconic.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11847258538287</id>
+      <title>Purple</title>
+      <s:price currency="USD">73.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10278218400047</id>
+    <published>2026-08-19T21:49:58-07:00</published>
+    <updated>2026-08-19T21:49:58-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/mona-silver-layering-necklace"/>
+    <title>Mona Silver Layering Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/3.png?v=1766728638"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            69.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Our Mona Silver Layering Necklace looks like the best item you'd find at an estate sale. Its vintage charm &amp; beautiful layers create a sophisticated look that's easily dressed up or down.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Layered Necklace</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:tag>Pendant</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10278218400047</id>
+      <title>Default Title</title>
+      <s:price currency="USD">69.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10278216335663</id>
+    <published>2026-08-19T21:49:57-07:00</published>
+    <updated>2026-08-19T21:49:57-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/blair-silver-baguette-chain-necklace"/>
+    <title>Blair Silver Baguette Chain Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Blair_Silver_Necklace.jpg?v=1722365887"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            77.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Blair Silver Baguette Chain Necklace is giving serious main character energy, in the best way. Made with a chunky paperclip chain and beautiful baguette-cut CZ stones with a sleek toggle clasp. </p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Chain Necklace</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10278216335663</id>
+      <title>Default Title</title>
+      <s:price currency="USD">77.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10278199361839</id>
+    <published>2026-08-19T21:49:56-07:00</published>
+    <updated>2026-08-19T21:49:56-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/saint-silver-curb-chain-necklace"/>
+    <title>Saint Silver Curb Chain Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/2.png?v=1766729619"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            70.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>Bold yet sleek, our Saint Silver Curb Chain Necklace catch the light at every angle, creating a bold look worthy of a double take. </span></p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Chain Necklace</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10278199361839</id>
+      <title>Default Title</title>
+      <s:price currency="USD">70.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10278189531439</id>
+    <published>2026-08-19T21:49:54-07:00</published>
+    <updated>2026-08-19T21:49:54-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/arlo-silver-baguette-link-necklace"/>
+    <title>Arlo Silver Baguette Link Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Arlo_Silver_Necklace.jpg?v=1722365886"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            82.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Arlo Silver Baguette Link Necklace is an essential layering piece that features emerald baguette-cut CZ's and tiny gems on a delicate cable chain. Looks great alone or layered with our Damian Cross Necklace.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Chain Necklace</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10278189531439</id>
+      <title>Default Title</title>
+      <s:price currency="USD">82.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10239494193455</id>
+    <published>2026-08-19T21:49:35-07:00</published>
+    <updated>2026-08-19T21:49:35-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/ariel-pearl-gold-necklace"/>
+    <title>Ariel Pearl &amp; Gold Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Ariel_Necklace.jpg?v=1722365886"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            89.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><!----></p>
+<p>The Ariel Pearl &amp; Gold Necklace is the perfect answer to your mermaid dreams. Lustrous freshwater pearls are held together by a sleek gold toggle clasp. Pair it with the Ariel Pearl &amp; Gold Bracelet for maximum elegance.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10239494193455</id>
+      <title>Default Title</title>
+      <s:price currency="USD">89.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10239493407023</id>
+    <published>2026-08-19T21:49:34-07:00</published>
+    <updated>2026-08-19T21:49:34-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/mona-gold-layering-necklace"/>
+    <title>Mona Gold Layering Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/2_ee5dd356-6bf0-44fa-ad2a-20548aea39f8.png?v=1766733182"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            73.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Our Mona Gold Layering Necklace looks like the best item you'd find at an estate sale. Its vintage charm &amp; beautiful layers create a sophisticated look that's easily dressed up or down.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Chain Necklace</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Layered Necklace</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:tag>Pendant</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10239493407023</id>
+      <title>Default Title</title>
+      <s:price currency="USD">73.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10239491637551</id>
+    <published>2026-08-19T21:49:32-07:00</published>
+    <updated>2026-08-19T21:49:32-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/blair-gold-baguette-chain-necklace"/>
+    <title>Blair Gold Baguette Chain Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/2_5463581e-08cd-4f84-8fcb-54d76bc4c86a.png?v=1766733705"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            78.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Blair Gold Baguette Chain Necklace is giving serious main character energy, in the best way. Made with a chunky paperclip chain and beautiful baguette-cut CZ stones with a sleek toggle clasp. </p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Chain Necklace</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10239491637551</id>
+      <title>Default Title</title>
+      <s:price currency="USD">78.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10239490588975</id>
+    <published>2026-08-19T21:49:31-07:00</published>
+    <updated>2026-08-19T21:49:31-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/auden-layered-chain-necklace"/>
+    <title>Auden Layered Chain Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Auden_Necklace.jpg?v=1722365887"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            75.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Your layering issues, solved. The Auden Layered Chain Necklace features one box chain and one twisted chain dangling from a lobster clasp, for a super cute layering duo that won't tangle or move around. Available in gold. </p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Chain Necklace</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Layered Necklace</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10239490588975</id>
+      <title>Default Title</title>
+      <s:price currency="USD">75.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10239489671471</id>
+    <published>2026-08-19T21:49:30-07:00</published>
+    <updated>2026-08-19T21:49:30-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/freya-pearl-necklace"/>
+    <title>Freya Pearl Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/1_0148caa6-79a4-486e-bbe5-dad224610ec2.png?v=1766734069"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            70.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Not your mom's pearls: we love our moms, but we do things differently. The Freya Pearl Necklace features a natural freshwater pearl suspended by a gold curb chain, which toughens &amp; modernizes this classic look. </p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Chain Necklace</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10239489671471</id>
+      <title>Default Title</title>
+      <s:price currency="USD">70.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

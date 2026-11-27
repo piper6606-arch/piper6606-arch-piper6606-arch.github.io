@@ -1,0 +1,1013 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://ivymanorjewelry.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://ivymanorjewelry.com/collections/delicate.atom"/>
+  <title>Ivy Manor Jewelry</title>
+  <updated>2026-08-19T21:51:08-07:00</updated>
+  <author>
+    <name>Ivy Manor Jewelry</name>
+  </author>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12444377121071</id>
+    <published>2026-08-19T21:51:08-07:00</published>
+    <updated>2026-08-19T21:51:08-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/astral-silver-bangle"/>
+    <title>Astral Silver Bangle</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/461.png?v=1770609221"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            72.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Astral Silver Bangle reimagines the star motif as a sleek, architectural cuff. Featuring a hidden hinge, a pavé-set star, and a trail of crystals, it catches light from every angle—wear solo for cosmic magic or stack for maximum impact.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12444377121071</id>
+      <title>Default Title</title>
+      <s:price currency="USD">72.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12444222226735</id>
+    <published>2026-08-19T21:51:07-07:00</published>
+    <updated>2026-08-19T21:51:07-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/the-azure-flora-bracelet"/>
+    <title>Azure Flora Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/451_aad005d1-9254-4321-b6f5-dc046b8752af.png?v=1770608804"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            70.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Azure Flora Bracelet captures “vacation mode” energy by reimagining vintage florals with an ombre gradient of crystals, shifting from deep sapphire to electric teal on a luxe gold-tone finish. These ocean-inspired petals catch the light with every movement, offering the perfect pop of color for any moment.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12444222226735</id>
+      <title>Default Title</title>
+      <s:price currency="USD">70.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12261493604655</id>
+    <published>2026-08-19T21:50:59-07:00</published>
+    <updated>2026-08-19T21:50:59-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/kaia-baroque-drops"/>
+    <title>Kaia Baroque Drops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/41.png?v=1770290456"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Kaia Baroque Drops deliver that coveted "perfectly imperfect" aesthetic in one chic package. We contrasted a sleek, geometric gold link with a raw, square-cut baroque pearl, blending industrial cool with organic beauty. The creamy luster of the pearl softens the architectural hardware, making this the ultimate day-to-night hero piece that looks just as expensive with vintage denim as it does with silk.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Drop Earrings</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12261493604655</id>
+      <title>Default Title</title>
+      <s:price currency="USD">60.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11895680827695</id>
+    <published>2026-08-19T21:50:53-07:00</published>
+    <updated>2026-08-19T21:50:53-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/chroma-green-tennis-bracelet"/>
+    <title>Chroma Green Tennis Bracelet</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/201.png?v=1769488050"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            63.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Giving serious old-money energy with a rebellious edge, we’ve reimagined the classic tennis style with a continuous stream of vibrant, wear it solo or layered to instantly elevate your look from basic to iconic.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Bracelet</s:tag>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11895680827695</id>
+      <title>Green</title>
+      <s:price currency="USD">63.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11894794912047</id>
+    <published>2026-08-19T21:50:49-07:00</published>
+    <updated>2026-08-19T21:50:49-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/chroma-green-tennis-necklace"/>
+    <title>Chroma Green Tennis Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/343.png?v=1769589705"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            73.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Giving serious old-money energy with a rebellious edge, we’ve reimagined the classic tennis style with a continuous stream of vibrant, wear it solo or layered to instantly elevate your look from basic to iconic.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11894794912047</id>
+      <title>Green</title>
+      <s:price currency="USD">73.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11894758441263</id>
+    <published>2026-08-19T21:50:48-07:00</published>
+    <updated>2026-08-19T21:50:48-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/chroma-clear-tennis-necklace"/>
+    <title>Chroma Clear Tennis Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/342.png?v=1769589705"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            73.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Giving serious old-money energy with a rebellious edge, we’ve reimagined the classic tennis style with a continuous stream of vibrant, wear it solo or layered to instantly elevate your look from basic to iconic.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11894758441263</id>
+      <title>Clear</title>
+      <s:price currency="USD">73.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11894439641391</id>
+    <published>2026-08-19T21:50:47-07:00</published>
+    <updated>2026-08-19T21:50:47-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/lumina-silver-toggle-pendant-necklace"/>
+    <title>Lumina Silver Toggle Pendant Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/363.png?v=1769509117"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            68.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Reimagining timeless mother-of-pearl, this rectangular pendant is paired with a bold silver paperclip chain and a front-facing toggle clasp. The high-contrast design creates a structured silhouette, catching light with a dreamy, iridescent glow for a modern statement.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11894439641391</id>
+      <title>Silver</title>
+      <s:price currency="USD">68.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11893799190831</id>
+    <published>2026-08-19T21:50:44-07:00</published>
+    <updated>2026-08-19T21:50:44-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/rose-shell-wave-silverring"/>
+    <title>Rosé Shell Wave Silver Ring</title>
+    <s:type>Rings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/283_2adfddba-26c8-4390-8e8c-e44687d85f8b.png?v=1769669592"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Rings<br>
+        <strong>Price: </strong>
+            55.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Rosé Shell Wave Silver Ring brings dreamy, multi-textured elegance to your collection. Its modern, fluid wave design contrasts cool stainless steel with soft white shell beads and playful pink zircons—reimagining feminine elegance with a sleek, sculptural silhouette that feels both fresh and enduring.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11893799190831</id>
+      <title>7 / Silver</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11893220770095</id>
+    <published>2026-08-19T21:50:43-07:00</published>
+    <updated>2026-08-19T21:50:43-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/lumina-silver-ingot-huggies"/>
+    <title>Lumina Silver Ingot Huggies</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/85.png?v=1769671039"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            70.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Lumina  Silver Ingot Huggies are your new “main character” essential. This modern redesign of the classic hoop features a sleek, trapezoidal charm inlaid with glowing iridescent mother-of-pearl—a tribute to vintage opulence, toughened up with clean lines and a high-shine Silver finish for a fresh, “old money” power move.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Huggies</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11893220770095</id>
+      <title>Silver</title>
+      <s:price currency="USD">70.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11892855144751</id>
+    <published>2026-08-19T21:50:41-07:00</published>
+    <updated>2026-08-19T21:50:41-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/siren-silver-spiral-studs"/>
+    <title>Siren Silver Spiral Studs</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/103_aeaacc16-4e59-4b12-bf28-e02367f70957.png?v=1769678737"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            49.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Siren Silver Spiral Studs are giving serious "out of office" energy, even if you’re just at your desk. We’ve taken the organic, hypnotic curves of a seashell and reimagined them in a liquid-silver finish. They are a sculptural twist on seaside nostalgia, distilled into a compact, high-shine design that commands attention without saying a word.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Studs</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11892855144751</id>
+      <title>Silver</title>
+      <s:price currency="USD">49.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11892774830383</id>
+    <published>2026-08-19T21:50:39-07:00</published>
+    <updated>2026-08-19T21:50:39-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/zephire-drift-studded-huggies"/>
+    <title>Zephire Drift Studded Huggies</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/113_b21d24e7-53be-4ada-9a15-e6441e0907c1.png?v=1769757301"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            58.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Zephire Drift Huggies reimagine a delicate motif with an industrial-gold finish and pavé wings, offering a sharp, modern take on a classic symbol. Wear them for a subtle sparkle or stack with heavier pieces to toughen the dreamy aesthetic.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Huggies</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11892774830383</id>
+      <title>Studded</title>
+      <s:price currency="USD">58.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11890735743279</id>
+    <published>2026-08-19T21:50:37-07:00</published>
+    <updated>2026-08-19T21:50:37-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/chevron-spear-drops"/>
+    <title>Chevron Spear Drops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/151_39fbc906-bd34-4329-ad25-e78f73c35e23.png?v=1769756452"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            65.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Chevron Spear Drops sharpen your look with a sleek, architectural silhouette inspired by ceremonial spears. Featuring a geometric chevron cutout and shimmering pavé crystals, they blend warrior energy with "old money" elegance—a bold, sculptural statement perfect for commanding any occasion.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Studs</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11890735743279</id>
+      <title>Default Title</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11890453020975</id>
+    <published>2026-08-19T21:50:34-07:00</published>
+    <updated>2026-08-19T21:50:34-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/dor-petal-studs"/>
+    <title>D&apos;Or Petal Studs</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/131_83fdf6a5-40d3-4052-8f5a-2e13713e2d4b.png?v=1769671581"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            59.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The D'Or Petal Studs reimagines the floral charm into a bold, crystal-encrusted centerpiece with a rebellious black stone at its core. They are the ultimate "fresh start" for your jewelry box, easily dressed up for a gala or down for a coffee run.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Studs</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11890453020975</id>
+      <title>Default Title</title>
+      <s:price currency="USD">59.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11890334630191</id>
+    <published>2026-08-19T21:50:33-07:00</published>
+    <updated>2026-08-19T21:50:33-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/zephire-drift-huggies"/>
+    <title>Zephire Drift Huggies</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/123_0c9819a0-480e-4c89-959b-2290742f3808.png?v=1769757299"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            56.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Zephire Drift Huggies reimagine a delicate motif with an industrial-gold finish and pavé wings, offering a sharp, modern take on a classic symbol. Wear them for a subtle sparkle or stack with heavier pieces to toughen the dreamy aesthetic.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Huggies</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11890334630191</id>
+      <title>Gold</title>
+      <s:price currency="USD">56.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11888399974703</id>
+    <published>2026-08-19T21:50:32-07:00</published>
+    <updated>2026-08-19T21:50:32-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/siren-spiral-studs"/>
+    <title>Siren Gold Spiral Studs</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/101_e2c3ec60-c4eb-4a92-ba02-7abba55e75f7.png?v=1769678712"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            49.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Siren Gold Spiral Studs are giving serious "out of office" energy, even if you’re just at your desk. We’ve taken the organic, hypnotic curves of a seashell and reimagined them in a liquid-gold finish. They are a sculptural twist on seaside nostalgia, distilled into a compact, high-shine design that commands attention without saying a word.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Studs</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11888399974703</id>
+      <title>Gold</title>
+      <s:price currency="USD">49.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11886675820847</id>
+    <published>2026-08-19T21:50:29-07:00</published>
+    <updated>2026-08-19T21:50:29-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/lumina-ingot-huggies"/>
+    <title>Lumina Gold Ingot Huggies</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/86.png?v=1769671757"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            70.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Lumina Ingot Huggies are your new “main character” essential. This modern redesign of the classic hoop features a sleek, trapezoidal charm inlaid with glowing iridescent mother-of-pearl—a tribute to vintage opulence, toughened up with clean lines and a high-shine gold finish for a fresh, “old money” power move.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Huggies</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11886675820847</id>
+      <title>Gold</title>
+      <s:price currency="USD">70.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11885108298031</id>
+    <published>2026-08-19T21:50:27-07:00</published>
+    <updated>2026-08-19T21:50:27-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/secret-vault-ring"/>
+    <title>Secret Vault Ring</title>
+    <s:type>Rings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/311_2ca23047-324d-4aa4-9e46-b73a1ab4a641.png?v=1769669992"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Rings<br>
+        <strong>Price: </strong>
+            50.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Secret Vault Ring reinvents the classic band with a textured gold wire frame, featuring a dangling padlock and key charm duo. This modern design transforms a romantic concept into a bold, conversational statement—wear it solo to catch the light or pair it for an “old money” aesthetic.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11885108298031</id>
+      <title>7</title>
+      <s:price currency="USD">50.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11853086097711</id>
+    <published>2026-08-19T21:50:23-07:00</published>
+    <updated>2026-08-19T21:50:23-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/veriditas-muse-necklace"/>
+    <title>Veriditas Muse Necklace</title>
+    <s:type>Bracelet</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/401.png?v=1769508705"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Bracelet<br>
+        <strong>Price: </strong>
+            61.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Veriditas Muse Necklace reimagines heirloom elegance with a rhythmic strand of green aventurine cylinders and white pearls, linked by a shimmering gold chain. This modern design balances serene texture with architectural strength—perfect for stacking or as a grounded solo statement.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11853086097711</id>
+      <title>Default Title</title>
+      <s:price currency="USD">61.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11852872188207</id>
+    <published>2026-08-19T21:50:22-07:00</published>
+    <updated>2026-08-19T21:50:22-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/celestial-charm-necklace"/>
+    <title>Celestial Charm Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/413_0e168783-f519-4d59-ae19-c7ec612c2c07.png?v=1769674267"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            55.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Celestial Charm Necklace reimagines the talisman with a deep emerald green stone flanked by gold starbursts and crystal droplets. This  design toughens a classic chain, creating a delicate yet powerful focal point perfect for layering or wearing solo.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11852872188207</id>
+      <title>Default Title</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11852621054255</id>
+    <published>2026-08-19T21:50:21-07:00</published>
+    <updated>2026-08-19T21:50:21-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/prism-bead-necklace"/>
+    <title>Prism Bead Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/432.png?v=1769507856"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            58.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Prism Bead Necklace reimagines the beaded necklace with a sleek gold satellite chain accented by vibrant turquoise, crimson, and amber stones. This modern, sculptural piece offers a polished pop of color, designed to catch the light and elevate any neutral stack.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11852621054255</id>
+      <title>15.7+1.9inchs</title>
+      <s:price currency="USD">58.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11852621054255</id>
+      <title>12.3+1.9inchs</title>
+      <s:price currency="USD">58.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11852404031791</id>
+    <published>2026-08-19T21:50:19-07:00</published>
+    <updated>2026-08-19T21:50:19-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/amulet-clover-necklace"/>
+    <title>Amulet Clover Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/391_8156eddd-77df-403e-9b54-4b8264ad91ae.png?v=1769507237"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            59.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Amulet Clover Necklace is your daily dose of "everything is falling into place" energy. Forget the clunky charms of the past; this delicate yet resilient chain is studded with precision-set zircon that catches the light like a subtle wink.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11852404031791</id>
+      <title>Default Title</title>
+      <s:price currency="USD">59.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11851668062511</id>
+    <published>2026-08-19T21:50:18-07:00</published>
+    <updated>2026-08-19T21:50:18-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/etoile-pearl-necklace"/>
+    <title>Etoile Pearl Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/451.png?v=1769506405"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            81.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div class="ds-message _63c77b1">
+<div class="ds-markdown">
+<p class="ds-markdown-paragraph"><span>The Etoile Pearl Necklace reimagines classic pearls with open-work gold "X" charms, creating a rhythmic contrast between organic luster and sharp geometry. This celestial design offers a fresh, edgy twist—perfect for stacking or wearing solo for an elevated, ethereal look.</span></p>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11851668062511</id>
+      <title>Default Title</title>
+      <s:price currency="USD">81.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11850819207471</id>
+    <published>2026-08-19T21:50:16-07:00</published>
+    <updated>2026-08-19T21:50:16-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/dor-petal-necklace"/>
+    <title>D&apos;Or Petal Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/01.png?v=1769507711"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            59.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The D'Or Petal Necklace reimagines the floral charm into a bold, crystal-encrusted centerpiece with a rebellious black stone at its core. This delicate yet commanding piece delivers high-fashion heiress energy, perfect for elevating a plunging neckline or toughening up an oversized blazer.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11850819207471</id>
+      <title>Default Title</title>
+      <s:price currency="USD">59.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11849952395567</id>
+    <published>2026-08-19T21:50:14-07:00</published>
+    <updated>2026-08-19T21:50:14-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/nocturne-toggle-strand"/>
+    <title>Nocturne Toggle Strand</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/381.png?v=1769503174"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            78.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Nocturne Toggle Strand is the ultimate power move for your jewelry capsule, delivering serious "main character" intensity. We alternating smooth, ink-black Agate beads with high-shine gold spacers for a rhythmic, bold aesthetic. This piece isn't just an accessory—it’s a modern reinterpretation of classic dark elegance ，shows a confident, edgy statement.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11849952395567</id>
+      <title>Default Title</title>
+      <s:price currency="USD">78.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11849063006511</id>
+    <published>2026-08-19T21:50:13-07:00</published>
+    <updated>2026-08-19T21:50:13-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/chroma-heart-necklace"/>
+    <title>Chroma Heart Necklace</title>
+    <s:type>Necklace</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/372_6bc52c8d-c66f-4b05-8677-7a4bf58b2c3b.png?v=1769571933"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Necklace<br>
+        <strong>Price: </strong>
+            73.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Chroma Heart Necklace reimagines the classic pendant with vibrant, faceted gemstones in sapphire and colorless hues, set along a delicate gold chain. Nestled between textured charms, each heart creates a dreamy yet modern aesthetic—perfect for layering or wearing solo as a fresh take on nostalgic charm.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Necklace</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11849063006511</id>
+      <title>Clear</title>
+      <s:price currency="USD">73.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11849063006511</id>
+      <title>Blue</title>
+      <s:price currency="USD">73.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

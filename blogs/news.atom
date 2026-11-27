@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://ivymanorjewelry.com/blogs/news.atom</id>
+  <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/blogs/news"/>
+  <link rel="self" type="application/atom+xml" href="https://ivymanorjewelry.com/blogs/news.atom"/>
+  <title>Ivy Manor Jewelry - News</title>
+  <author>
+    <name>Ivy Manor Jewelry</name>
+  </author>
+</feed>

@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://ivymanorjewelry.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://ivymanorjewelry.com/collections/huggies.atom"/>
+  <title>Ivy Manor Jewelry</title>
+  <updated>2026-08-19T21:51:01-07:00</updated>
+  <author>
+    <name>Ivy Manor Jewelry</name>
+  </author>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12261679857967</id>
+    <published>2026-08-19T21:51:01-07:00</published>
+    <updated>2026-08-19T21:51:01-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/trinity-illusion-silver-hoops"/>
+    <title>Trinity Illusion Silver Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor Jewelry</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/53.png?v=1770291228"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor Jewelry<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            58.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Trinity Illusion Silver Hoops deliver the perfect ear stack in one piece. Combining high-polish bands with a twisted-rope center, they create the curated look of three separate earrings—an “instant stack” that adds serious texture and dimension with effortless style.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Huggies</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12261679857967</id>
+      <title>Default Title</title>
+      <s:price currency="USD">58.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/12261609865519</id>
+    <published>2026-08-19T21:51:00-07:00</published>
+    <updated>2026-08-19T21:51:00-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/trinity-illusion-gold-hoops"/>
+    <title>Trinity Illusion Gold Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor Jewelry</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/51_89a040f5-8f00-48cc-9866-ca6016b82219.png?v=1770290911"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor Jewelry<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            58.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>The Trinity Illusion Gold Hoops deliver the perfect ear stack in one piece. Combining high-polish bands with a twisted-rope center, they create the curated look of three separate earrings—an “instant stack” that adds serious texture and dimension with effortless style.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Huggies</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/12261609865519</id>
+      <title>Default Title</title>
+      <s:price currency="USD">58.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11893220770095</id>
+    <published>2026-08-19T21:50:43-07:00</published>
+    <updated>2026-08-19T21:50:43-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/lumina-silver-ingot-huggies"/>
+    <title>Lumina Silver Ingot Huggies</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/85.png?v=1769671039"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            70.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Lumina  Silver Ingot Huggies are your new “main character” essential. This modern redesign of the classic hoop features a sleek, trapezoidal charm inlaid with glowing iridescent mother-of-pearl—a tribute to vintage opulence, toughened up with clean lines and a high-shine Silver finish for a fresh, “old money” power move.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Huggies</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11893220770095</id>
+      <title>Silver</title>
+      <s:price currency="USD">70.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11892774830383</id>
+    <published>2026-08-19T21:50:39-07:00</published>
+    <updated>2026-08-19T21:50:39-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/zephire-drift-studded-huggies"/>
+    <title>Zephire Drift Studded Huggies</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/113_b21d24e7-53be-4ada-9a15-e6441e0907c1.png?v=1769757301"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            58.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Zephire Drift Huggies reimagine a delicate motif with an industrial-gold finish and pavé wings, offering a sharp, modern take on a classic symbol. Wear them for a subtle sparkle or stack with heavier pieces to toughen the dreamy aesthetic.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Huggies</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11892774830383</id>
+      <title>Studded</title>
+      <s:price currency="USD">58.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11890334630191</id>
+    <published>2026-08-19T21:50:33-07:00</published>
+    <updated>2026-08-19T21:50:33-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/zephire-drift-huggies"/>
+    <title>Zephire Drift Huggies</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/123_0c9819a0-480e-4c89-959b-2290742f3808.png?v=1769757299"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            56.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Zephire Drift Huggies reimagine a delicate motif with an industrial-gold finish and pavé wings, offering a sharp, modern take on a classic symbol. Wear them for a subtle sparkle or stack with heavier pieces to toughen the dreamy aesthetic.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Huggies</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11890334630191</id>
+      <title>Gold</title>
+      <s:price currency="USD">56.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11886675820847</id>
+    <published>2026-08-19T21:50:29-07:00</published>
+    <updated>2026-08-19T21:50:29-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/lumina-ingot-huggies"/>
+    <title>Lumina Gold Ingot Huggies</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/86.png?v=1769671757"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            70.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Lumina Ingot Huggies are your new “main character” essential. This modern redesign of the classic hoop features a sleek, trapezoidal charm inlaid with glowing iridescent mother-of-pearl—a tribute to vintage opulence, toughened up with clean lines and a high-shine gold finish for a fresh, “old money” power move.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Huggies</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11886675820847</id>
+      <title>Gold</title>
+      <s:price currency="USD">70.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10265812533551</id>
+    <published>2026-08-19T21:49:37-07:00</published>
+    <updated>2026-08-19T21:49:37-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/zoey-drop-huggies-silver"/>
+    <title>Zoey Silver Drop Huggies</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Zoey_Hoops_Silver_Blue.jpg?v=1721594379"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            67.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Ethereal and vibrant, the Zoey Silver Drop Huggies are a gorgeous spin on classic huggies. Dangling baguette-cut crystals give effortless glam. Choose from three stunning color combos in Sterling Silver.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Huggies</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10265812533551</id>
+      <title>Blue</title>
+      <s:price currency="USD">67.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10265812533551</id>
+      <title>Purple</title>
+      <s:price currency="USD">67.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10265812533551</id>
+      <title>Pink</title>
+      <s:price currency="USD">67.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10105551978799</id>
+    <published>2026-08-19T21:48:51-07:00</published>
+    <updated>2026-08-19T21:48:51-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/classic-tiny-gold-hoops"/>
+    <title>Classic Tiny Gold Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Classic_Tiny_Gold_Hoops.jpg?v=1721594367"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            30.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The essential everyday piece! Our Classic Gold Hoops are perfect worn alone or as a solid foundation for your layering stack. The click-on closure ensures maximum comfort for everyday wear. Shown in Tiny.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Huggies</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10105551978799</id>
+      <title>Default Title</title>
+      <s:price currency="USD">30.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10068957233455</id>
+    <published>2026-08-19T21:48:40-07:00</published>
+    <updated>2026-08-19T21:48:40-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/stella-wide-star-hoops"/>
+    <title>Stella Wide Star Hoops</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Stella_Hoops_1.jpg?v=1721594380"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            70.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Shine bright in the Stella Wide Star Hoops. Dazzle like the night sky with star-shaped patterns inlaid with brilliant crystals and crafted in 14k gold vermeil. An elevated take on a classic chubby hoop.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Huggies</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:tag>Vermeil</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10068957233455</id>
+      <title>Default Title</title>
+      <s:price currency="USD">70.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10068339360047</id>
+    <published>2026-08-19T21:48:39-07:00</published>
+    <updated>2026-08-19T21:48:39-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/zoey-drop-huggies-gold"/>
+    <title>Zoey Gold Drop Huggies</title>
+    <s:type>Earrings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Zoey_Hoops_Gold_Green.jpg?v=1721594381"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Earrings<br>
+        <strong>Price: </strong>
+            65.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Ethereal and vibrant, the Zoey Gold Drop Huggies are a gorgeous spin on classic huggies. Dangling baguette-cut crystals give effortless glam. Choose from three stunning color combos in 14k Gold Vermeil.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Earrings</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Huggies</s:tag>
+    <s:tag>Vermeil</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10068339360047</id>
+      <title>Green</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10068339360047</id>
+      <title>Blue</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10068339360047</id>
+      <title>Clear</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://ivymanorjewelry.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://ivymanorjewelry.com/collections/rings.atom"/>
+  <title>Ivy Manor Jewelry</title>
+  <updated>2026-08-19T21:50:44-07:00</updated>
+  <author>
+    <name>Ivy Manor Jewelry</name>
+  </author>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11893799190831</id>
+    <published>2026-08-19T21:50:44-07:00</published>
+    <updated>2026-08-19T21:50:44-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/rose-shell-wave-silverring"/>
+    <title>Rosé Shell Wave Silver Ring</title>
+    <s:type>Rings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/283_2adfddba-26c8-4390-8e8c-e44687d85f8b.png?v=1769669592"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Rings<br>
+        <strong>Price: </strong>
+            55.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Rosé Shell Wave Silver Ring brings dreamy, multi-textured elegance to your collection. Its modern, fluid wave design contrasts cool stainless steel with soft white shell beads and playful pink zircons—reimagining feminine elegance with a sleek, sculptural silhouette that feels both fresh and enduring.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:tag>Silver</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11893799190831</id>
+      <title>7 / Silver</title>
+      <s:price currency="USD">55.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11885226918191</id>
+    <published>2026-08-19T21:50:28-07:00</published>
+    <updated>2026-08-19T21:50:28-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/origami-fold-ring"/>
+    <title>Origami Gold Fold Ring</title>
+    <s:type>Rings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/301_7180cdd2-34c5-4b6b-aa48-3104c750001e.png?v=1769669955"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Rings<br>
+        <strong>Price: </strong>
+            65.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Origami Fold Ring redefines basics with bold geometry, transforming the classic wrap design into a modern sculpture. Its polished gold-toned bands appear to “fold” over the finger, accented with shimmering zircon sections, creating a sculptural cocktail ring that catches every light and layers like modern art.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Gold</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11885226918191</id>
+      <title>6 / Gold</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11885226918191</id>
+      <title>7 / Gold</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11885226918191</id>
+      <title>8 / Gold</title>
+      <s:price currency="USD">65.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11885108298031</id>
+    <published>2026-08-19T21:50:27-07:00</published>
+    <updated>2026-08-19T21:50:27-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/secret-vault-ring"/>
+    <title>Secret Vault Ring</title>
+    <s:type>Rings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/311_2ca23047-324d-4aa4-9e46-b73a1ab4a641.png?v=1769669992"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Rings<br>
+        <strong>Price: </strong>
+            50.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Secret Vault Ring reinvents the classic band with a textured gold wire frame, featuring a dangling padlock and key charm duo. This modern design transforms a romantic concept into a bold, conversational statement—wear it solo to catch the light or pair it for an “old money” aesthetic.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11885108298031</id>
+      <title>7</title>
+      <s:price currency="USD">50.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11884909953327</id>
+    <published>2026-08-19T21:50:26-07:00</published>
+    <updated>2026-08-19T21:50:26-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/gilded-petal-ring"/>
+    <title>Gilded Gold Petal Ring</title>
+    <s:type>Rings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/291_466ed3a0-1f41-468f-bd09-55dc101bf5ca.png?v=1770000700"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Rings<br>
+        <strong>Price: </strong>
+            67.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Gilded Gold Petal Ring delivers “main character energy” with a bold, sculptural twist. It reimagines the floral motif into an abstract, wing-like petal, crafted from high-shine gold-toned steel and encrusted with pavé white zircons. This oversized design acts as modern armor, confidently subverting delicate stereotypes.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Gold</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11884909953327</id>
+      <title>7 / Gold</title>
+      <s:price currency="USD">67.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/11884103205167</id>
+    <published>2026-08-19T21:50:24-07:00</published>
+    <updated>2026-08-19T21:50:24-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/tessera-multi-band-ring"/>
+    <title>Tessera Gold Multi-Band Ring</title>
+    <s:type>Rings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/321_0928e871-e5b4-421b-900c-c0422441b770.png?v=1770000720"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Rings<br>
+        <strong>Price: </strong>
+            75.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The Tessera Multi-Band Ring delivers serious “main character energy.” It reimagines the classic stack with four interlocking, gold-toned bands, punctuated by crisp white and deep emerald zircons. This engineered piece is a modern architectural statement—replacing the clutter of multiple rings with one high-shine, perfectly curated design.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Gold</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:tag>Statement</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/11884103205167</id>
+      <title>7 / Gold</title>
+      <s:price currency="USD">75.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://ivymanorjewelry.com/products/10194152227119</id>
+    <published>2026-08-19T21:49:17-07:00</published>
+    <updated>2026-08-19T21:49:17-07:00</updated>
+    <link rel="alternate" type="text/html" href="https://ivymanorjewelry.com/products/rainbow-baguette-gemstone-ring"/>
+    <title>Rainbow Baguette Gemstone Ring</title>
+    <s:type>Rings</s:type>
+    <s:vendor>Ivy Manor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0812/8056/5551/files/Rainbow_Ring.jpg?v=1722718926"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Ivy Manor<br>
+        <strong>Type: </strong>Rings<br>
+        <strong>Price: </strong>
+            83.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>The modern classic Rainbow Baguette Gemstone Ring features a gorgeous array of rainbow-colored stones set on an adjustable gold vermeil band. A dream piece when worn alone, or dazzling in a stack.</p>
+<!----></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Delicate</s:tag>
+    <s:tag>Gold</s:tag>
+    <s:tag>Rings</s:tag>
+    <s:tag>Vermeil</s:tag>
+    <s:variant>
+      <id>https://ivymanorjewelry.com/products/10194152227119</id>
+      <title>Default Title</title>
+      <s:price currency="USD">83.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>
