@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search | Ivy Manor Jewelry</title>
+<link rel="stylesheet" href="../cdn/shop/t/4/assets/theme.css">
+<style>
+  body{margin:0;background:#fff;color:#2b2b2b;font-family:Georgia,'Times New Roman',serif}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid #e6e2dd;padding:26px 0;text-align:center}
+  header a{color:inherit;text-decoration:none;font-size:30px;letter-spacing:.16em}
+  .bar{padding:44px 0 10px;text-align:center}
+  h1{font-size:13px;letter-spacing:.34em;text-transform:uppercase;font-weight:400;margin:0 0 22px}
+  input[type=search]{width:100%;max-width:520px;padding:14px 18px;border:1px solid #cfc8c0;
+    border-radius:0;font:inherit;font-size:16px;outline:none}
+  input[type=search]:focus{border-color:#8d7f70}
+  .count{text-align:center;font-size:12px;letter-spacing:.18em;color:#8a8078;margin:18px 0 30px;text-transform:uppercase}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:34px 22px;padding-bottom:70px}
+  .card{text-decoration:none;color:inherit;display:block}
+  .card .ph{background:#f4f1ee;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .card img{width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}
+  .card .ti{font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin:14px 0 4px;text-align:center}
+  .card .pr{font-size:13px;color:#6f675f;text-align:center}
+  .empty{text-align:center;color:#8a8078;padding:40px 0 80px;font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="../">IVY MANOR</a></div></header>
+<div class="wrap">
+  <div class="bar">
+    <h1>Search</h1>
+    <input type="search" id="q" placeholder="Search jewelry..." autocomplete="off">
+  </div>
+  <div class="count" id="count"></div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" style="display:none">No products match your search.</div>
+</div>
+<script>
+const grid = document.getElementById('grid'),
+      input = document.getElementById('q'),
+      count = document.getElementById('count'),
+      empty = document.getElementById('empty');
+let DATA = [];
+fetch('index.json').then(r => r.json()).then(d => {
+  DATA = d;
+  const q = new URLSearchParams(location.search).get('q') || '';
+  input.value = q;
+  render(q);
+});
+function render(q) {
+  const s = q.trim().toLowerCase();
+  const hits = !s ? [] : DATA.filter(p =>
+      (p.t + ' ' + p.ty + ' ' + (p.g || []).join(' ')).toLowerCase().includes(s));
+  grid.innerHTML = hits.map(p => `
+    <a class="card" href="../products/${p.h}/">
+      <div class="ph">${p.i ? `<img src="${p.i}" alt="${p.t}" loading="lazy">` : ''}</div>
+      <div class="ti">${p.t}</div>
+      <div class="pr">$${Number(p.p).toFixed(2)}</div>
+    </a>`).join('');
+  count.textContent = s ? hits.length + ' result' + (hits.length === 1 ? '' : 's') : 'Type to search ' + DATA.length + ' pieces';
+  empty.style.display = s && !hits.length ? 'block' : 'none';
+}
+input.addEventListener('input', () => {
+  const q = input.value;
+  history.replaceState(null, '', q ? '?q=' + encodeURIComponent(q) : location.pathname);
+  render(q);
+});
+</script>
+</body>
+</html>
